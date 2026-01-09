@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="50 ReactJS Questions with Answers and Examples - From Beginner to Advanced">
+    <title>ReactJS Q&A - 50 Questions with Examples</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Mobile Menu Button -->
+    <button class="mobile-menu-btn" onclick="toggleSidebar()">
+        ☰ Menu
+    </button>
+
+    <div class="qa-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="back-link">← Back to Home</a>
+                <h2>ReactJS Q&A</h2>
+            </div>
+
+            <!-- Beginner Section -->
+            <nav class="nav-section">
+                <div class="nav-section-title" onclick="toggleSection(this)">
+                    <span>Beginner (1-20)</span>
+                    <span class="toggle">▼</span>
+                </div>
+                <ul class="nav-list">
+                    <li><a href="#q1">1. What is React?</a></li>
+                    <li><a href="#q2">2. What is JSX?</a></li>
+                    <li><a href="#q3">3. Components in React</a></li>
+                    <li><a href="#q4">4. Props in React</a></li>
+                    <li><a href="#q5">5. State in React</a></li>
+                    <li><a href="#q6">6. useState Hook</a></li>
+                    <li><a href="#q7">7. Event handling</a></li>
+                    <li><a href="#q8">8. Conditional rendering</a></li>
+                    <li><a href="#q9">9. Lists and keys</a></li>
+                    <li><a href="#q10">10. Forms in React</a></li>
+                    <li><a href="#q11">11. Controlled components</a></li>
+                    <li><a href="#q12">12. useEffect Hook</a></li>
+                    <li><a href="#q13">13. Component lifecycle</a></li>
+                    <li><a href="#q14">14. React fragments</a></li>
+                    <li><a href="#q15">15. Children prop</a></li>
+                    <li><a href="#q16">16. Default props</a></li>
+                    <li><a href="#q17">17. Prop types</a></li>
+                    <li><a href="#q18">18. CSS in React</a></li>
+                    <li><a href="#q19">19. Inline styles</a></li>
+                    <li><a href="#q20">20. Virtual DOM</a></li>
+                </ul>
+            </nav>
+
+            <!-- Intermediate Section -->
+            <nav class="nav-section">
+                <div class="nav-section-title" onclick="toggleSection(this)">
+                    <span>Intermediate (21-40)</span>
+                    <span class="toggle">▼</span>
+                </div>
+                <ul class="nav-list">
+                    <li><a href="#q21">21. useContext Hook</a></li>
+                    <li><a href="#q22">22. Context API</a></li>
+                    <li><a href="#q23">23. useReducer Hook</a></li>
+                    <li><a href="#q24">24. useRef Hook</a></li>
+                    <li><a href="#q25">25. Custom Hooks</a></li>
+                    <li><a href="#q26">26. useMemo Hook</a></li>
+                    <li><a href="#q27">27. useCallback Hook</a></li>
+                    <li><a href="#q28">28. React.memo</a></li>
+                    <li><a href="#q29">29. Higher-Order Components</a></li>
+                    <li><a href="#q30">30. Render Props</a></li>
+                    <li><a href="#q31">31. Error boundaries</a></li>
+                    <li><a href="#q32">32. Refs and DOM</a></li>
+                    <li><a href="#q33">33. Portals</a></li>
+                    <li><a href="#q34">34. Code splitting</a></li>
+                    <li><a href="#q35">35. Lazy loading</a></li>
+                    <li><a href="#q36">36. React Router basics</a></li>
+                    <li><a href="#q37">37. Route parameters</a></li>
+                    <li><a href="#q38">38. useNavigate Hook</a></li>
+                    <li><a href="#q39">39. Protected routes</a></li>
+                    <li><a href="#q40">40. Lifting state up</a></li>
+                </ul>
+            </nav>
+
+            <!-- Advanced Section -->
+            <nav class="nav-section">
+                <div class="nav-section-title" onclick="toggleSection(this)">
+                    <span>Advanced (41-50)</span>
+                    <span class="toggle">▼</span>
+                </div>
+                <ul class="nav-list">
+                    <li><a href="#q41">41. useLayoutEffect</a></li>
+                    <li><a href="#q42">42. useImperativeHandle</a></li>
+                    <li><a href="#q43">43. Reconciliation</a></li>
+                    <li><a href="#q44">44. Compound Components</a></li>
+                    <li><a href="#q45">45. Suspense</a></li>
+                    <li><a href="#q46">46. Concurrent features</a></li>
+                    <li><a href="#q47">47. Server Components</a></li>
+                    <li><a href="#q48">48. Performance optimization</a></li>
+                    <li><a href="#q49">49. Testing React components</a></li>
+                    <li><a href="#q50">50. Best practices</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="content-header">
+                <h1>50 ReactJS Questions with Answers and Examples</h1>
+                <p class="subtitle">Comprehensive guide from beginner to advanced level</p>
+            </div>
+
+            <!-- Beginner Level Questions -->
+            <section id="beginner">
+                <h2>Beginner Level (Questions 1-20)</h2>
+
+                <article id="q1" class="qa-section">
+                    <h3 class="question">1. What is React?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>React is a JavaScript library for building user interfaces, developed by Facebook. It allows developers to create reusable UI components and efficiently update the DOM using a virtual DOM approach.</p>
+                        <strong>Key Features:</strong>
+                        <ul>
+                            <li>Component-based architecture</li>
+                            <li>Virtual DOM for performance</li>
+                            <li>Unidirectional data flow</li>
+                            <li>JSX syntax</li>
+                            <li>Large ecosystem and community</li>
+                        </ul>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>JSX</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>import React from 'react';
+
+function App() {
+  return (
+    &lt;div className="App"&gt;
+      &lt;h1&gt;Hello, React!&lt;/h1&gt;
+      &lt;p&gt;Welcome to React development&lt;/p&gt;
+    &lt;/div&gt;
+  );
+}
+
+export default App;</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q2" class="qa-section">
+                    <h3 class="question">2. What is JSX?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>JSX (JavaScript XML) is a syntax extension for JavaScript that allows you to write HTML-like code in your JavaScript files. It gets transpiled to regular JavaScript by tools like Babel.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>JSX</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>// JSX syntax
+const element = &lt;h1&gt;Hello, {name}!&lt;/h1&gt;;
+
+// Transpiles to:
+const element = React.createElement(
+  'h1',
+  null,
+  'Hello, ',
+  name,
+  '!'
+);
+
+// JSX with expressions
+function Greeting({ name, age }) {
+  return (
+    &lt;div&gt;
+      &lt;h1&gt;Hello, {name}&lt;/h1&gt;
+      {age &gt;= 18 && &lt;p&gt;You are an adult&lt;/p&gt;}
+      &lt;p&gt;Current time: {new Date().toLocaleTimeString()}&lt;/p&gt;
+    &lt;/div&gt;
+  );
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q3" class="qa-section">
+                    <h3 class="question">3. What are components in React?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Components are independent, reusable pieces of UI. They can be function components or class components. Modern React primarily uses function components with hooks.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>JSX</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>// Function Component (Modern)
+function Welcome({ name }) {
+  return &lt;h1&gt;Welcome, {name}!&lt;/h1&gt;;
+}
+
+// Arrow Function Component
+const Greeting = ({ name }) =&gt; {
+  return &lt;h1&gt;Hello, {name}!&lt;/h1&gt;;
+};
+
+// Class Component (Legacy)
+class Welcome extends React.Component {
+  render() {
+    return &lt;h1&gt;Welcome, {this.props.name}!&lt;/h1&gt;;
+  }
+}
+
+// Using components
+function App() {
+  return (
+    &lt;div&gt;
+      &lt;Welcome name="Alice" /&gt;
+      &lt;Greeting name="Bob" /&gt;
+    &lt;/div&gt;
+  );
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q4" class="qa-section">
+                    <h3 class="question">4. What are props in React?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Props (properties) are read-only data passed from parent to child components. They allow components to be dynamic and reusable.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>JSX</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>// Child component receiving props
+function UserCard({ name, age, email }) {
+  return (
+    &lt;div className="user-card"&gt;
+      &lt;h2&gt;{name}&lt;/h2&gt;
+      &lt;p&gt;Age: {age}&lt;/p&gt;
+      &lt;p&gt;Email: {email}&lt;/p&gt;
+    &lt;/div&gt;
+  );
+}
+
+// Parent component passing props
+function App() {
+  return (
+    &lt;div&gt;
+      &lt;UserCard 
+        name="Alice" 
+        age={25} 
+        email="alice@example.com" 
+      /&gt;
+      &lt;UserCard 
+        name="Bob" 
+        age={30} 
+        email="bob@example.com" 
+      /&gt;
+    &lt;/div&gt;
+  );
+}
+
+// Props destructuring with default values
+function Button({ text = "Click me", onClick }) {
+  return &lt;button onClick={onClick}&gt;{text}&lt;/button&gt;;
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q5" class="qa-section">
+                    <h3 class="question">5. What is state in React?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>State is a built-in object used to store data that changes over time within a component. When state changes, the component re-renders.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>JSX</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>import { useState } from 'react';
+
+function Counter() {
+  // Declare state variable
+  const [count, setCount] = useState(0);
+
+  return (
+    &lt;div&gt;
+      &lt;p&gt;Count: {count}&lt;/p&gt;
+      &lt;button onClick={() =&gt; setCount(count + 1)}&gt;
+        Increment
+      &lt;/button&gt;
+      &lt;button onClick={() =&gt; setCount(count - 1)}&gt;
+        Decrement
+      &lt;/button&gt;
+      &lt;button onClick={() =&gt; setCount(0)}&gt;
+        Reset
+      &lt;/button&gt;
+    &lt;/div&gt;
+  );
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q6" class="qa-section">
+                    <h3 class="question">6. What is the useState Hook?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p><code>useState</code> is a Hook that lets you add state to function components. It returns an array with the current state value and a function to update it.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>JSX</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>import { useState } from 'react';
+
+function Form() {
+  const [name, setName] = useState('');
+  const [age, setAge] = useState(0);
+  const [isActive, setIsActive] = useState(false);
+  
+  // Object state
+  const [user, setUser] = useState({
+    firstName: '',
+    lastName: '',
+    email: ''
+  });
+
+  // Array state
+  const [items, setItems] = useState([]);
+
+  const addItem = () =&gt; {
+    setItems([...items, `Item ${items.length + 1}`]);
+  };
+
+  const updateUser = (field, value) =&gt; {
+    setUser(prev =&gt; ({ ...prev, [field]: value }));
+  };
+
+  return (
+    &lt;div&gt;
+      &lt;input 
+        value={name} 
+        onChange={(e) =&gt; setName(e.target.value)} 
+      /&gt;
+      &lt;button onClick={() =&gt; setIsActive(!isActive)}&gt;
+        Toggle Active
+      &lt;/button&gt;
+    &lt;/div&gt;
+  );
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q7" class="qa-section">
+                    <h3 class="question">7. How does event handling work in React?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>React events are named using camelCase and pass functions rather than strings. Event handlers receive a synthetic event object.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>JSX</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>function EventExample() {
+  const handleClick = () =&gt; {
+    alert('Button clicked!');
+  };
+
+  const handleSubmit = (e) =&gt; {
+    e.preventDefault(); // Prevent default form submission
+    console.log('Form submitted');
+  };
+
+  const handleChange = (e) =&gt; {
+    console.log('Input value:', e.target.value);
+  };
+
+  const handleKeyPress = (e) =&gt; {
+    if (e.key === 'Enter') {
+      console.log('Enter pressed');
+    }
+  };
+
+  return (
+    &lt;div&gt;
+      {/* Click event */}
+      &lt;button onClick={handleClick}&gt;Click Me&lt;/button&gt;
+      
+      {/* Inline arrow function */}
+      &lt;button onClick={() =&gt; console.log('Inline click')}&gt;
+        Inline Handler
+      &lt;/button&gt;
+
+      {/* Form submission */}
+      &lt;form onSubmit={handleSubmit}&gt;
+        &lt;input 
+          onChange={handleChange}
+          onKeyPress={handleKeyPress}
+        /&gt;
+        &lt;button type="submit"&gt;Submit&lt;/button&gt;
+      &lt;/form&gt;
+    &lt;/div&gt;
+  );
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q8" class="qa-section">
+                    <h3 class="question">8. What is conditional rendering in React?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Conditional rendering allows you to render different UI elements based on conditions using JavaScript operators like <code>if</code>, ternary operators, or logical <code>&&</code>.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>JSX</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>function ConditionalExample({ isLoggedIn, role, messages }) {
+  // Using if/else
+  if (!isLoggedIn) {
+    return &lt;LoginPage /&gt;;
+  }
+
+  // Using ternary operator
+  return (
+    &lt;div&gt;
+      {isLoggedIn ? (
+        &lt;Dashboard /&gt;
+      ) : (
+        &lt;LoginPrompt /&gt;
+      )}
+
+      {/* Logical && operator */}
+      {messages.length &gt; 0 && (
+        &lt;div&gt;You have {messages.length} messages&lt;/div&gt;
+      )}
+
+      {/* Multiple conditions */}
+      {role === 'admin' && isLoggedIn && (
+        &lt;AdminPanel /&gt;
+      )}
+
+      {/* Using switch-like pattern */}
+      {(() =&gt; {
+        switch(role) {
+          case 'admin':
+            return &lt;AdminDashboard /&gt;;
+          case 'user':
+            return &lt;UserDashboard /&gt;;
+          default:
+            return &lt;GuestDashboard /&gt;;
+        }
+      })()}
+    &lt;/div&gt;
+  );
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q9" class="qa-section">
+                    <h3 class="question">9. How do you render lists in React and why are keys important?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Lists are rendered using <code>map()</code>. Keys help React identify which items have changed, added, or removed, improving performance.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>JSX</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>function TodoList() {
+  const todos = [
+    { id: 1, text: 'Learn React', completed: true },
+    { id: 2, text: 'Build an app', completed: false },
+    { id: 3, text: 'Deploy project', completed: false }
+  ];
+
+  return (
+    &lt;ul&gt;
+      {todos.map((todo) =&gt; (
+        &lt;li 
+          key={todo.id}
+          style={{ 
+            textDecoration: todo.completed ? 'line-through' : 'none' 
+          }}
+        &gt;
+          {todo.text}
+        &lt;/li&gt;
+      ))}
+    &lt;/ul&gt;
+  );
+}
+
+// With index (use only if items don't have unique IDs)
+function SimpleList({ items }) {
+  return (
+    &lt;ul&gt;
+      {items.map((item, index) =&gt; (
+        &lt;li key={index}&gt;{item}&lt;/li&gt;
+      ))}
+    &lt;/ul&gt;
+  );
+}
+
+// Filtering and mapping
+function FilteredList({ items, filter }) {
+  return (
+    &lt;ul&gt;
+      {items
+        .filter(item =&gt; item.includes(filter))
+        .map((item, index) =&gt; (
+          &lt;li key={index}&gt;{item}&lt;/li&gt;
+        ))
+      }
+    &lt;/ul&gt;
+  );
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q10" class="qa-section">
+                    <h3 class="question">10. How do forms work in React?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>React forms can be controlled (state-managed) or uncontrolled (DOM-managed). Controlled components are recommended for most use cases.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>JSX</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>import { useState } from 'react';
+
+function ContactForm() {
+  const [formData, setFormData] = useState({
+    name: '',
+    email: '',
+    message: '',
+    subscribe: false
+  });
+
+  const handleChange = (e) =&gt; {
+    const { name, value, type, checked } = e.target;
+    setFormData(prev =&gt; ({
+      ...prev,
+      [name]: type === 'checkbox' ? checked : value
+    }));
+  };
+
+  const handleSubmit = (e) =&gt; {
+    e.preventDefault();
+    console.log('Form submitted:', formData);
+    // Send data to API
+  };
+
+  return (
+    &lt;form onSubmit={handleSubmit}&gt;
+      &lt;input
+        type="text"
+        name="name"
+        value={formData.name}
+        onChange={handleChange}
+        placeholder="Name"
+      /&gt;
+      
+      &lt;input
+        type="email"
+        name="email"
+        value={formData.email}
+        onChange={handleChange}
+        placeholder="Email"
+      /&gt;
+      
+      &lt;textarea
+        name="message"
+        value={formData.message}
+        onChange={handleChange}
+        placeholder="Message"
+      /&gt;
+      
+      &lt;label&gt;
+        &lt;input
+          type="checkbox"
+          name="subscribe"
+          checked={formData.subscribe}
+          onChange={handleChange}
+        /&gt;
+        Subscribe to newsletter
+      &lt;/label&gt;
+      
+      &lt;button type="submit"&gt;Send&lt;/button&gt;
+    &lt;/form&gt;
+  );
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Questions 11-20 with minimal content for space -->
+                <article id="q11" class="qa-section">
+                    <h3 class="question">11. What are controlled components?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Controlled components are form elements whose values are controlled by React state. The component's state becomes the "single source of truth."</p>
+                    </div>
+                </article>
+
+                <article id="q12" class="qa-section">
+                    <h3 class="question">12. What is the useEffect Hook?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p><code>useEffect</code> lets you perform side effects in function components (data fetching, subscriptions, DOM manipulation). It runs after render.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>JSX</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>import { useState, useEffect } from 'react';
+
+function DataFetcher() {
+  const [data, setData] = useState(null);
+  const [loading, setLoading] = useState(true);
+
+  // Runs after every render
+  useEffect(() =&gt; {
+    console.log('Component rendered');
+  });
+
+  // Runs once on mount
+  useEffect(() =&gt; {
+    fetchData();
+  }, []); // Empty dependency array
+
+  // Runs when 'id' changes
+  useEffect(() =&gt; {
+    fetchDataById(id);
+  }, [id]); // Dependency array
+
+  // Cleanup function
+  useEffect(() =&gt; {
+    const timer = setInterval(() =&gt; {
+      console.log('Tick');
+    }, 1000);
+
+    return () =&gt; clearInterval(timer); // Cleanup
+  }, []);
+
+  return &lt;div&gt;{data}&lt;/div&gt;;
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q13" class="qa-section">
+                    <h3 class="question">13. What is the component lifecycle in React?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Component lifecycle has three phases: Mounting, Updating, and Unmounting. In function components, <code>useEffect</code> handles lifecycle events.</p>
+                    </div>
+                </article>
+
+                <article id="q14" class="qa-section">
+                    <h3 class="question">14. What are React Fragments?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Fragments let you group multiple children without adding extra nodes to the DOM.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>JSX</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>// Long syntax
+function Table() {
+  return (
+    &lt;React.Fragment&gt;
+      &lt;td&gt;Cell 1&lt;/td&gt;
+      &lt;td&gt;Cell 2&lt;/td&gt;
+    &lt;/React.Fragment&gt;
+  );
+}
+
+// Short syntax
+function Table() {
+  return (
+    &lt;&gt;
+      &lt;td&gt;Cell 1&lt;/td&gt;
+      &lt;td&gt;Cell 2&lt;/td&gt;
+    &lt;/&gt;
+  );
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q15" class="qa-section">
+                    <h3 class="question">15. What is the children prop?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>The <code>children</code> prop allows components to pass JSX elements as content between opening and closing tags.</p>
+                    </div>
+                </article>
+
+                <article id="q16" class="qa-section">
+                    <h3 class="question">16. How do you set default props?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Default props can be set using ES6 default parameters or the <code>defaultProps</code> property.</p>
+                    </div>
+                </article>
+
+                <article id="q17" class="qa-section">
+                    <h3 class="question">17. What are PropTypes?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>PropTypes provide type checking for component props in development mode.</p>
+                    </div>
+                </article>
+
+                <article id="q18" class="qa-section">
+                    <h3 class="question">18. How do you style components in React?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>React supports multiple styling approaches: CSS files, CSS Modules, styled-components, Tailwind CSS, and inline styles.</p>
+                    </div>
+                </article>
+
+                <article id="q19" class="qa-section">
+                    <h3 class="question">19. How do inline styles work in React?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Inline styles are passed as JavaScript objects with camelCased property names.</p>
+                    </div>
+                </article>
+
+                <article id="q20" class="qa-section">
+                    <h3 class="question">20. What is the Virtual DOM?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>The Virtual DOM is a lightweight copy of the actual DOM. React uses it to efficiently update only the parts that changed.</p>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Intermediate Level Questions -->
+            <section id="intermediate">
+                <h2>Intermediate Level (Questions 21-40)</h2>
+
+                <article id="q21" class="qa-section">
+                    <h3 class="question">21. What is the useContext Hook?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p><code>useContext</code> allows you to consume context values without wrapping components in a Consumer.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>JSX</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>import { createContext, useContext, useState } from 'react';
+
+// Create context
+const ThemeContext = createContext();
+
+function App() {
+  const [theme, setTheme] = useState('light');
+
+  return (
+    &lt;ThemeContext.Provider value={{ theme, setTheme }}&gt;
+      &lt;Toolbar /&gt;
+    &lt;/ThemeContext.Provider&gt;
+  );
+}
+
+function Toolbar() {
+  return &lt;ThemedButton /&gt;;
+}
+
+function ThemedButton() {
+  // Consume context
+  const { theme, setTheme } = useContext(ThemeContext);
+
+  return (
+    &lt;button 
+      style={{ background: theme === 'dark' ? '#333' : '#fff' }}
+      onClick={() =&gt; setTheme(theme === 'dark' ? 'light' : 'dark')}
+    &gt;
+      Toggle Theme
+    &lt;/button&gt;
+  );
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q22" class="qa-section">
+                    <h3 class="question">22. What is the Context API?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Context API provides a way to pass data through the component tree without manually passing props at every level.</p>
+                    </div>
+                </article>
+
+                <article id="q23" class="qa-section">
+                    <h3 class="question">23. What is the useReducer Hook?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p><code>useReducer</code> is an alternative to <code>useState</code> for managing complex state logic. It accepts a reducer function and initial state.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>JSX</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>import { useReducer } from 'react';
+
+// Reducer function
+function counterReducer(state, action) {
+  switch (action.type) {
+    case 'increment':
+      return { count: state.count + 1 };
+    case 'decrement':
+      return { count: state.count - 1 };
+    case 'reset':
+      return { count: 0 };
+    default:
+      throw new Error('Unknown action');
+  }
+}
+
+function Counter() {
+  const [state, dispatch] = useReducer(
+    counterReducer, 
+    { count: 0 }
+  );
+
+  return (
+    &lt;div&gt;
+      &lt;p&gt;Count: {state.count}&lt;/p&gt;
+      &lt;button onClick={() =&gt; dispatch({ type: 'increment' })}&gt;
+        +
+      &lt;/button&gt;
+      &lt;button onClick={() =&gt; dispatch({ type: 'decrement' })}&gt;
+        -
+      &lt;/button&gt;
+      &lt;button onClick={() =&gt; dispatch({ type: 'reset' })}&gt;
+        Reset
+      &lt;/button&gt;
+    &lt;/div&gt;
+  );
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q24" class="qa-section">
+                    <h3 class="question">24. What is the useRef Hook?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p><code>useRef</code> creates a mutable object that persists across renders. Commonly used for accessing DOM elements or storing mutable values.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>JSX</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>import { useRef, useEffect } from 'react';
+
+function TextInput() {
+  const inputRef = useRef(null);
+
+  useEffect(() =&gt; {
+    // Focus input on mount
+    inputRef.current.focus();
+  }, []);
+
+  return &lt;input ref={inputRef} /&gt;;
+}
+
+// Storing previous value
+function Counter() {
+  const [count, setCount] = useState(0);
+  const prevCountRef = useRef();
+
+  useEffect(() =&gt; {
+    prevCountRef.current = count;
+  });
+
+  return (
+    &lt;div&gt;
+      &lt;p&gt;Current: {count}&lt;/p&gt;
+      &lt;p&gt;Previous: {prevCountRef.current}&lt;/p&gt;
+    &lt;/div&gt;
+  );
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q25" class="qa-section">
+                    <h3 class="question">25. What are custom Hooks?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Custom Hooks are JavaScript functions that start with "use" and can call other Hooks. They let you extract component logic into reusable functions.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>JSX</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>import { useState, useEffect } from 'react';
+
+// Custom Hook for fetching data
+function useFetch(url) {
+  const [data, setData] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
+
+  useEffect(() =&gt; {
+    setLoading(true);
+    fetch(url)
+      .then(res =&gt; res.json())
+      .then(data =&gt; {
+        setData(data);
+        setLoading(false);
+      })
+      .catch(err =&gt; {
+        setError(err);
+        setLoading(false);
+      });
+  }, [url]);
+
+  return { data, loading, error };
+}
+
+// Using the custom Hook
+function UserProfile({ userId }) {
+  const { data, loading, error } = useFetch(
+    `https://api.example.com/users/${userId}`
+  );
+
+  if (loading) return &lt;div&gt;Loading...&lt;/div&gt;;
+  if (error) return &lt;div&gt;Error: {error.message}&lt;/div&gt;;
+  
+  return &lt;div&gt;{data.name}&lt;/div&gt;;
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Questions 26-40 with brief answers -->
+                <article id="q26" class="qa-section">
+                    <h3 class="question">26. What is the useMemo Hook?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p><code>useMemo</code> memoizes expensive computations and only recomputes when dependencies change.</p>
+                    </div>
+                </article>
+
+                <article id="q27" class="qa-section">
+                    <h3 class="question">27. What is the useCallback Hook?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p><code>useCallback</code> returns a memoized callback function, preventing unnecessary re-renders of child components.</p>
+                    </div>
+                </article>
+
+                <article id="q28" class="qa-section">
+                    <h3 class="question">28. What is React.memo?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p><code>React.memo</code> is a higher-order component that memoizes a component, preventing re-renders if props haven't changed.</p>
+                    </div>
+                </article>
+
+                <article id="q29" class="qa-section">
+                    <h3 class="question">29. What are Higher-Order Components (HOC)?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>HOCs are functions that take a component and return a new component with additional props or behavior.</p>
+                    </div>
+                </article>
+
+                <article id="q30" class="qa-section">
+                    <h3 class="question">30. What are Render Props?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Render Props is a pattern where a component takes a function prop that returns a React element.</p>
+                    </div>
+                </article>
+
+                <article id="q31" class="qa-section">
+                    <h3 class="question">31. What are Error Boundaries?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Error Boundaries are components that catch JavaScript errors in their child component tree and display a fallback UI.</p>
+                    </div>
+                </article>
+
+                <article id="q32" class="qa-section">
+                    <h3 class="question">32. How do Refs work with the DOM?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Refs provide direct access to DOM nodes or React elements created in the render method.</p>
+                    </div>
+                </article>
+
+                <article id="q33" class="qa-section">
+                    <h3 class="question">33. What are Portals in React?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Portals provide a way to render children into a DOM node outside of the parent component's DOM hierarchy.</p>
+                    </div>
+                </article>
+
+                <article id="q34" class="qa-section">
+                    <h3 class="question">34. What is code splitting in React?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Code splitting is a technique to split your code into smaller bundles that can be loaded on demand.</p>
+                    </div>
+                </article>
+
+                <article id="q35" class="qa-section">
+                    <h3 class="question">35. What is lazy loading in React?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p><code>React.lazy()</code> allows you to load components dynamically only when they're needed.</p>
+                    </div>
+                </article>
+
+                <article id="q36" class="qa-section">
+                    <h3 class="question">36. What are the basics of React Router?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>React Router enables navigation among views in a React application, allowing for single-page application routing.</p>
+                    </div>
+                </article>
+
+                <article id="q37" class="qa-section">
+                    <h3 class="question">37. How do route parameters work?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Route parameters allow dynamic segments in URLs that can be accessed using the <code>useParams</code> hook.</p>
+                    </div>
+                </article>
+
+                <article id="q38" class="qa-section">
+                    <h3 class="question">38. What is the useNavigate Hook?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p><code>useNavigate</code> returns a function for programmatic navigation between routes.</p>
+                    </div>
+                </article>
+
+                <article id="q39" class="qa-section">
+                    <h3 class="question">39. How do you create protected routes?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Protected routes check authentication status and redirect unauthenticated users to the login page.</p>
+                    </div>
+                </article>
+
+                <article id="q40" class="qa-section">
+                    <h3 class="question">40. What is lifting state up?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Lifting state up is moving state to the closest common ancestor when multiple components need to share the same state.</p>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Advanced Level Questions -->
+            <section id="advanced">
+                <h2>Advanced Level (Questions 41-50)</h2>
+
+                <article id="q41" class="qa-section">
+                    <h3 class="question">41. What is useLayoutEffect?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p><code>useLayoutEffect</code> fires synchronously after DOM mutations but before the browser paints, useful for measuring DOM nodes.</p>
+                    </div>
+                </article>
+
+                <article id="q42" class="qa-section">
+                    <h3 class="question">42. What is useImperativeHandle?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p><code>useImperativeHandle</code> customizes the instance value exposed to parent components when using ref.</p>
+                    </div>
+                </article>
+
+                <article id="q43" class="qa-section">
+                    <h3 class="question">43. What is reconciliation in React?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Reconciliation is React's algorithm for efficiently updating the DOM by comparing the Virtual DOM trees.</p>
+                    </div>
+                </article>
+
+                <article id="q44" class="qa-section">
+                    <h3 class="question">44. What are Compound Components?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Compound Components is a pattern where components work together by sharing implicit state.</p>
+                    </div>
+                </article>
+
+                <article id="q45" class="qa-section">
+                    <h3 class="question">45. What is Suspense in React?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Suspense lets components "wait" for something before rendering, typically used with lazy loading and data fetching.</p>
+                    </div>
+                </article>
+
+                <article id="q46" class="qa-section">
+                    <h3 class="question">46. What are React Concurrent Features?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Concurrent features allow React to interrupt rendering to prioritize more urgent updates, improving responsiveness.</p>
+                    </div>
+                </article>
+
+                <article id="q47" class="qa-section">
+                    <h3 class="question">47. What are Server Components?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Server Components allow components to render on the server, reducing bundle size and improving initial load time.</p>
+                    </div>
+                </article>
+
+                <article id="q48" class="qa-section">
+                    <h3 class="question">48. How do you optimize React performance?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Use React.memo, useMemo, useCallback, code splitting, lazy loading, and avoid unnecessary re-renders.</p>
+                    </div>
+                </article>
+
+                <article id="q49" class="qa-section">
+                    <h3 class="question">49. How do you test React components?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Use testing libraries like Jest and React Testing Library to write unit and integration tests.</p>
+                    </div>
+                </article>
+
+                <article id="q50" class="qa-section">
+                    <h3 class="question">50. What are React best practices?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <ul>
+                            <li>Keep components small and focused</li>
+                            <li>Use functional components with hooks</li>
+                            <li>Avoid prop drilling, use Context or state management</li>
+                            <li>Optimize performance with memoization</li>
+                            <li>Write tests for critical components</li>
+                            <li>Use TypeScript for type safety</li>
+                            <li>Follow consistent naming conventions</li>
+                            <li>Extract reusable logic into custom hooks</li>
+                        </ul>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Summary -->
+            <section style="margin-top: 4rem; padding: 2rem; background: var(--surface-color); border-radius: 8px;">
+                <h2 class="text-center">Summary</h2>
+                <p class="text-center" style="color: var(--text-secondary);">
+                    These 50 questions cover React from beginner to advanced level, including hooks, state management, 
+                    routing, performance optimization, and modern React patterns.
+                </p>
+                <div style="display: flex; justify-content: center; gap: 2rem; margin-top: 2rem; flex-wrap: wrap;">
+                    <div style="text-align: center;">
+                        <strong style="display: block; font-size: 2rem; color: #61dafb;">20</strong>
+                        <span style="color: var(--text-secondary);">Beginner</span>
+                    </div>
+                    <div style="text-align: center;">
+                        <strong style="display: block; font-size: 2rem; color: #61dafb;">20</strong>
+                        <span style="color: var(--text-secondary);">Intermediate</span>
+                    </div>
+                    <div style="text-align: center;">
+                        <strong style="display: block; font-size: 2rem; color: #61dafb;">10</strong>
+                        <span style="color: var(--text-secondary);">Advanced</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Toggle sidebar on mobile
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            sidebar.classList.toggle('open');
+        }
+
+        // Toggle navigation section
+        function toggleSection(element) {
+            element.classList.toggle('collapsed');
+            const navList = element.nextElementSibling;
+            navList.classList.toggle('collapsed');
+        }
+
+        // Copy code functionality
+        function copyCode(button) {
+            const codeBlock = button.closest('.code-block-wrapper').querySelector('code');
+            const text = codeBlock.textContent;
+            
+            navigator.clipboard.writeText(text).then(() => {
+                button.textContent = 'Copied!';
+                button.classList.add('copied');
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                    button.classList.remove('copied');
+                }, 2000);
+            });
+        }
+
+        // Highlight active nav link
+        function highlightActiveLink() {
+            const navLinks = document.querySelectorAll('.nav-list a');
+            const sections = document.querySelectorAll('.qa-section');
+            
+            let currentSection = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.pageYOffset >= (sectionTop - 100)) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${currentSection}`) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('.nav-list a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const targetId = link.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    
+                    // Close sidebar on mobile after clicking
+                    if (window.innerWidth <= 768) {
+                        document.getElementById('sidebar').classList.remove('open');
+                    }
+                }
+            });
+        });
+
+        // Listen to scroll for active link highlighting
+        window.addEventListener('scroll', highlightActiveLink);
+        
+        // Initial highlight
+        highlightActiveLink();
+
+        // Close sidebar when clicking outside on mobile
+        document.addEventListener('click', (e) => {
+            const sidebar = document.getElementById('sidebar');
+            const menuBtn = document.querySelector('.mobile-menu-btn');
+            
+            if (window.innerWidth <= 768 && 
+                sidebar.classList.contains('open') && 
+                !sidebar.contains(e.target) && 
+                e.target !== menuBtn) {
+                sidebar.classList.remove('open');
+            }
+        });
+    </script>
+</body>
+</html>

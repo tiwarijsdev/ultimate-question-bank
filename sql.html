@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="25 SQL Questions with Answers and Examples - From Beginner to Advanced">
+    <title>SQL Q&A - 25 Questions with Examples</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Mobile Menu Button -->
+    <button class="mobile-menu-btn" onclick="toggleSidebar()">
+        ☰ Menu
+    </button>
+
+    <div class="qa-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="back-link">← Back to Home</a>
+                <h2>SQL Q&A</h2>
+            </div>
+
+            <!-- Beginner Section -->
+            <nav class="nav-section">
+                <div class="nav-section-title" onclick="toggleSection(this)">
+                    <span>Beginner (1-10)</span>
+                    <span class="toggle">▼</span>
+                </div>
+                <ul class="nav-list">
+                    <li><a href="#q1">1. What is SQL?</a></li>
+                    <li><a href="#q2">2. SELECT statement</a></li>
+                    <li><a href="#q3">3. WHERE clause</a></li>
+                    <li><a href="#q4">4. ORDER BY</a></li>
+                    <li><a href="#q5">5. INSERT statement</a></li>
+                    <li><a href="#q6">6. UPDATE statement</a></li>
+                    <li><a href="#q7">7. DELETE statement</a></li>
+                    <li><a href="#q8">8. Primary Key</a></li>
+                    <li><a href="#q9">9. Foreign Key</a></li>
+                    <li><a href="#q10">10. DISTINCT keyword</a></li>
+                </ul>
+            </nav>
+
+            <!-- Intermediate Section -->
+            <nav class="nav-section">
+                <div class="nav-section-title" onclick="toggleSection(this)">
+                    <span>Intermediate (11-20)</span>
+                    <span class="toggle">▼</span>
+                </div>
+                <ul class="nav-list">
+                    <li><a href="#q11">11. JOINs (INNER, LEFT, RIGHT)</a></li>
+                    <li><a href="#q12">12. GROUP BY</a></li>
+                    <li><a href="#q13">13. HAVING clause</a></li>
+                    <li><a href="#q14">14. Aggregate functions</a></li>
+                    <li><a href="#q15">15. Subqueries</a></li>
+                    <li><a href="#q16">16. UNION vs UNION ALL</a></li>
+                    <li><a href="#q17">17. Indexes</a></li>
+                    <li><a href="#q18">18. Views</a></li>
+                    <li><a href="#q19">19. Stored Procedures</a></li>
+                    <li><a href="#q20">20. Triggers</a></li>
+                </ul>
+            </nav>
+
+            <!-- Advanced Section -->
+            <nav class="nav-section">
+                <div class="nav-section-title" onclick="toggleSection(this)">
+                    <span>Advanced (21-25)</span>
+                    <span class="toggle">▼</span>
+                </div>
+                <ul class="nav-list">
+                    <li><a href="#q21">21. Window Functions</a></li>
+                    <li><a href="#q22">22. CTEs (Common Table Expressions)</a></li>
+                    <li><a href="#q23">23. Transactions</a></li>
+                    <li><a href="#q24">24. Normalization</a></li>
+                    <li><a href="#q25">25. Query Optimization</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="content-header">
+                <h1>25 SQL Questions with Answers and Examples</h1>
+                <p class="subtitle">Comprehensive guide from beginner to advanced level</p>
+            </div>
+
+            <!-- Beginner Level Questions -->
+            <section id="beginner">
+                <h2>Beginner Level (Questions 1-10)</h2>
+
+                <article id="q1" class="qa-section">
+                    <h3 class="question">1. What is SQL?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>SQL (Structured Query Language) is a standard programming language for managing and manipulating relational databases. It's used to query, insert, update, and delete data.</p>
+                        <strong>Key Features:</strong>
+                        <ul>
+                            <li>Data Query Language (DQL) - SELECT</li>
+                            <li>Data Definition Language (DDL) - CREATE, ALTER, DROP</li>
+                            <li>Data Manipulation Language (DML) - INSERT, UPDATE, DELETE</li>
+                            <li>Data Control Language (DCL) - GRANT, REVOKE</li>
+                        </ul>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Creating a database
+CREATE DATABASE CompanyDB;
+
+-- Using the database
+USE CompanyDB;
+
+-- Creating a table
+CREATE TABLE Employees (
+    EmployeeID INT PRIMARY KEY,
+    FirstName VARCHAR(50),
+    LastName VARCHAR(50),
+    Email VARCHAR(100),
+    HireDate DATE,
+    Salary DECIMAL(10, 2)
+);</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q2" class="qa-section">
+                    <h3 class="question">2. What is the SELECT statement?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>The SELECT statement is used to query and retrieve data from one or more tables in a database.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Select all columns from a table
+SELECT * FROM Employees;
+
+-- Select specific columns
+SELECT FirstName, LastName, Email FROM Employees;
+
+-- Select with alias
+SELECT 
+    FirstName AS 'First Name',
+    LastName AS 'Last Name',
+    Salary * 12 AS 'Annual Salary'
+FROM Employees;
+
+-- Select with calculations
+SELECT 
+    FirstName,
+    LastName,
+    Salary,
+    Salary * 1.10 AS 'Salary After 10% Raise'
+FROM Employees;
+
+-- Select top N rows
+SELECT TOP 5 * FROM Employees;  -- SQL Server
+-- or
+SELECT * FROM Employees LIMIT 5;  -- MySQL, PostgreSQL</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q3" class="qa-section">
+                    <h3 class="question">3. What is the WHERE clause?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>The WHERE clause is used to filter records based on specified conditions.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Simple WHERE clause
+SELECT * FROM Employees WHERE Salary > 50000;
+
+-- Multiple conditions with AND
+SELECT * FROM Employees 
+WHERE Salary > 50000 AND HireDate > '2020-01-01';
+
+-- Multiple conditions with OR
+SELECT * FROM Employees 
+WHERE Department = 'IT' OR Department = 'Sales';
+
+-- Using IN operator
+SELECT * FROM Employees 
+WHERE Department IN ('IT', 'Sales', 'Marketing');
+
+-- Using BETWEEN
+SELECT * FROM Employees 
+WHERE Salary BETWEEN 40000 AND 60000;
+
+-- Using LIKE for pattern matching
+SELECT * FROM Employees 
+WHERE Email LIKE '%@company.com';
+
+-- Using IS NULL
+SELECT * FROM Employees 
+WHERE ManagerID IS NULL;
+
+-- Using NOT
+SELECT * FROM Employees 
+WHERE NOT Department = 'HR';</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q4" class="qa-section">
+                    <h3 class="question">4. What is the ORDER BY clause?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>The ORDER BY clause is used to sort the result set in ascending (ASC) or descending (DESC) order.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Sort by one column (ascending by default)
+SELECT * FROM Employees ORDER BY LastName;
+
+-- Sort in descending order
+SELECT * FROM Employees ORDER BY Salary DESC;
+
+-- Sort by multiple columns
+SELECT * FROM Employees 
+ORDER BY Department ASC, Salary DESC;
+
+-- Sort with column position
+SELECT FirstName, LastName, Salary 
+FROM Employees 
+ORDER BY 3 DESC;  -- Sort by 3rd column (Salary)
+
+-- Sort with calculated column
+SELECT 
+    FirstName, 
+    LastName, 
+    Salary,
+    Salary * 12 AS AnnualSalary
+FROM Employees
+ORDER BY AnnualSalary DESC;</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q5" class="qa-section">
+                    <h3 class="question">5. What is the INSERT statement?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>The INSERT statement is used to add new records to a table.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Insert a single row with all columns
+INSERT INTO Employees (EmployeeID, FirstName, LastName, Email, HireDate, Salary)
+VALUES (1, 'John', 'Doe', 'john.doe@company.com', '2023-01-15', 55000);
+
+-- Insert a single row with specific columns
+INSERT INTO Employees (FirstName, LastName, Email)
+VALUES ('Jane', 'Smith', 'jane.smith@company.com');
+
+-- Insert multiple rows
+INSERT INTO Employees (EmployeeID, FirstName, LastName, Email, HireDate, Salary)
+VALUES 
+    (2, 'Alice', 'Johnson', 'alice.j@company.com', '2023-02-01', 60000),
+    (3, 'Bob', 'Williams', 'bob.w@company.com', '2023-03-10', 58000),
+    (4, 'Carol', 'Brown', 'carol.b@company.com', '2023-04-05', 62000);
+
+-- Insert from another table
+INSERT INTO EmployeeBackup (EmployeeID, FirstName, LastName)
+SELECT EmployeeID, FirstName, LastName 
+FROM Employees 
+WHERE HireDate > '2023-01-01';</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q6" class="qa-section">
+                    <h3 class="question">6. What is the UPDATE statement?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>The UPDATE statement is used to modify existing records in a table.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Update a single column
+UPDATE Employees 
+SET Salary = 60000 
+WHERE EmployeeID = 1;
+
+-- Update multiple columns
+UPDATE Employees 
+SET Salary = 65000, Email = 'newemail@company.com'
+WHERE EmployeeID = 2;
+
+-- Update with calculation
+UPDATE Employees 
+SET Salary = Salary * 1.10  -- 10% raise
+WHERE Department = 'IT';
+
+-- Update all rows (be careful!)
+UPDATE Employees 
+SET Status = 'Active';
+
+-- Update with subquery
+UPDATE Employees 
+SET Salary = (SELECT AVG(Salary) FROM Employees)
+WHERE Salary < (SELECT AVG(Salary) FROM Employees);
+
+-- Update with JOIN
+UPDATE e
+SET e.Salary = e.Salary * 1.15
+FROM Employees e
+INNER JOIN Departments d ON e.DepartmentID = d.DepartmentID
+WHERE d.DepartmentName = 'Sales';</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q7" class="qa-section">
+                    <h3 class="question">7. What is the DELETE statement?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>The DELETE statement is used to remove records from a table.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Delete specific rows
+DELETE FROM Employees 
+WHERE EmployeeID = 5;
+
+-- Delete with multiple conditions
+DELETE FROM Employees 
+WHERE Department = 'Sales' AND HireDate < '2020-01-01';
+
+-- Delete with subquery
+DELETE FROM Employees 
+WHERE Salary < (SELECT AVG(Salary) FROM Employees);
+
+-- Delete all rows (be very careful!)
+DELETE FROM Employees;
+
+-- TRUNCATE (faster for deleting all rows)
+TRUNCATE TABLE Employees;
+
+-- Delete with JOIN
+DELETE e
+FROM Employees e
+INNER JOIN Departments d ON e.DepartmentID = d.DepartmentID
+WHERE d.DepartmentName = 'Temp';</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q8" class="qa-section">
+                    <h3 class="question">8. What is a Primary Key?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>A Primary Key is a column (or set of columns) that uniquely identifies each row in a table. It cannot contain NULL values and must be unique.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Primary Key in CREATE TABLE
+CREATE TABLE Students (
+    StudentID INT PRIMARY KEY,
+    FirstName VARCHAR(50),
+    LastName VARCHAR(50),
+    Email VARCHAR(100) UNIQUE
+);
+
+-- Primary Key with AUTO_INCREMENT
+CREATE TABLE Orders (
+    OrderID INT PRIMARY KEY AUTO_INCREMENT,
+    CustomerID INT,
+    OrderDate DATE,
+    TotalAmount DECIMAL(10, 2)
+);
+
+-- Composite Primary Key (multiple columns)
+CREATE TABLE CourseEnrollments (
+    StudentID INT,
+    CourseID INT,
+    EnrollmentDate DATE,
+    PRIMARY KEY (StudentID, CourseID)
+);
+
+-- Add Primary Key to existing table
+ALTER TABLE Products
+ADD PRIMARY KEY (ProductID);
+
+-- Named Primary Key constraint
+CREATE TABLE Customers (
+    CustomerID INT,
+    CustomerName VARCHAR(100),
+    CONSTRAINT PK_Customer PRIMARY KEY (CustomerID)
+);</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q9" class="qa-section">
+                    <h3 class="question">9. What is a Foreign Key?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>A Foreign Key is a column (or set of columns) that creates a link between two tables. It references the Primary Key of another table, enforcing referential integrity.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Create parent table
+CREATE TABLE Departments (
+    DepartmentID INT PRIMARY KEY,
+    DepartmentName VARCHAR(50)
+);
+
+-- Create child table with Foreign Key
+CREATE TABLE Employees (
+    EmployeeID INT PRIMARY KEY,
+    FirstName VARCHAR(50),
+    LastName VARCHAR(50),
+    DepartmentID INT,
+    FOREIGN KEY (DepartmentID) REFERENCES Departments(DepartmentID)
+);
+
+-- Foreign Key with ON DELETE CASCADE
+CREATE TABLE Orders (
+    OrderID INT PRIMARY KEY,
+    CustomerID INT,
+    OrderDate DATE,
+    FOREIGN KEY (CustomerID) 
+        REFERENCES Customers(CustomerID) 
+        ON DELETE CASCADE
+);
+
+-- Foreign Key with ON UPDATE CASCADE
+CREATE TABLE OrderDetails (
+    OrderDetailID INT PRIMARY KEY,
+    OrderID INT,
+    ProductID INT,
+    Quantity INT,
+    FOREIGN KEY (OrderID) 
+        REFERENCES Orders(OrderID) 
+        ON DELETE CASCADE 
+        ON UPDATE CASCADE
+);
+
+-- Add Foreign Key to existing table
+ALTER TABLE Employees
+ADD FOREIGN KEY (DepartmentID) REFERENCES Departments(DepartmentID);</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q10" class="qa-section">
+                    <h3 class="question">10. What is the DISTINCT keyword?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>The DISTINCT keyword is used to return only unique values, eliminating duplicate records from the result set.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Get unique departments
+SELECT DISTINCT Department FROM Employees;
+
+-- Get unique combinations
+SELECT DISTINCT Department, JobTitle FROM Employees;
+
+-- Count unique values
+SELECT COUNT(DISTINCT Department) AS UniqueDepartments
+FROM Employees;
+
+-- DISTINCT with ORDER BY
+SELECT DISTINCT City 
+FROM Customers 
+ORDER BY City;
+
+-- Multiple columns
+SELECT DISTINCT 
+    Country, 
+    City 
+FROM Customers 
+ORDER BY Country, City;</code></pre>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Intermediate Level Questions -->
+            <section id="intermediate">
+                <h2>Intermediate Level (Questions 11-20)</h2>
+
+                <article id="q11" class="qa-section">
+                    <h3 class="question">11. What are JOINs in SQL?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>JOINs are used to combine rows from two or more tables based on a related column. Types include INNER JOIN, LEFT JOIN, RIGHT JOIN, and FULL JOIN.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- INNER JOIN (returns matching records)
+SELECT 
+    e.FirstName, 
+    e.LastName, 
+    d.DepartmentName
+FROM Employees e
+INNER JOIN Departments d ON e.DepartmentID = d.DepartmentID;
+
+-- LEFT JOIN (returns all from left table)
+SELECT 
+    e.FirstName, 
+    e.LastName, 
+    d.DepartmentName
+FROM Employees e
+LEFT JOIN Departments d ON e.DepartmentID = d.DepartmentID;
+
+-- RIGHT JOIN (returns all from right table)
+SELECT 
+    e.FirstName, 
+    e.LastName, 
+    d.DepartmentName
+FROM Employees e
+RIGHT JOIN Departments d ON e.DepartmentID = d.DepartmentID;
+
+-- FULL OUTER JOIN (returns all records)
+SELECT 
+    e.FirstName, 
+    e.LastName, 
+    d.DepartmentName
+FROM Employees e
+FULL OUTER JOIN Departments d ON e.DepartmentID = d.DepartmentID;
+
+-- Multiple JOINs
+SELECT 
+    o.OrderID,
+    c.CustomerName,
+    p.ProductName,
+    od.Quantity
+FROM Orders o
+INNER JOIN Customers c ON o.CustomerID = c.CustomerID
+INNER JOIN OrderDetails od ON o.OrderID = od.OrderID
+INNER JOIN Products p ON od.ProductID = p.ProductID;</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q12" class="qa-section">
+                    <h3 class="question">12. What is GROUP BY?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>GROUP BY is used to group rows that have the same values in specified columns. Often used with aggregate functions.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Count employees by department
+SELECT 
+    Department, 
+    COUNT(*) AS EmployeeCount
+FROM Employees
+GROUP BY Department;
+
+-- Average salary by department
+SELECT 
+    Department,
+    AVG(Salary) AS AverageSalary
+FROM Employees
+GROUP BY Department;
+
+-- Multiple aggregate functions
+SELECT 
+    Department,
+    COUNT(*) AS EmployeeCount,
+    AVG(Salary) AS AvgSalary,
+    MAX(Salary) AS MaxSalary,
+    MIN(Salary) AS MinSalary
+FROM Employees
+GROUP BY Department;
+
+-- GROUP BY multiple columns
+SELECT 
+    Department,
+    JobTitle,
+    COUNT(*) AS Count,
+    AVG(Salary) AS AvgSalary
+FROM Employees
+GROUP BY Department, JobTitle
+ORDER BY Department, JobTitle;</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q13" class="qa-section">
+                    <h3 class="question">13. What is the HAVING clause?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>HAVING is used to filter groups after GROUP BY, similar to WHERE but for aggregate functions.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Departments with more than 5 employees
+SELECT 
+    Department,
+    COUNT(*) AS EmployeeCount
+FROM Employees
+GROUP BY Department
+HAVING COUNT(*) > 5;
+
+-- Departments with average salary over 60000
+SELECT 
+    Department,
+    AVG(Salary) AS AvgSalary
+FROM Employees
+GROUP BY Department
+HAVING AVG(Salary) > 60000;
+
+-- WHERE vs HAVING
+SELECT 
+    Department,
+    AVG(Salary) AS AvgSalary
+FROM Employees
+WHERE HireDate > '2020-01-01'  -- Filter rows before grouping
+GROUP BY Department
+HAVING AVG(Salary) > 50000;     -- Filter groups after aggregation
+
+-- Multiple conditions in HAVING
+SELECT 
+    Department,
+    COUNT(*) AS EmpCount,
+    AVG(Salary) AS AvgSalary
+FROM Employees
+GROUP BY Department
+HAVING COUNT(*) > 3 AND AVG(Salary) > 55000;</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q14" class="qa-section">
+                    <h3 class="question">14. What are aggregate functions?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Aggregate functions perform calculations on multiple rows and return a single value. Common functions: COUNT, SUM, AVG, MAX, MIN.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- COUNT - count rows
+SELECT COUNT(*) AS TotalEmployees FROM Employees;
+SELECT COUNT(DISTINCT Department) AS UniqueDepartments FROM Employees;
+
+-- SUM - total of values
+SELECT SUM(Salary) AS TotalPayroll FROM Employees;
+
+-- AVG - average value
+SELECT AVG(Salary) AS AverageSalary FROM Employees;
+
+-- MAX and MIN
+SELECT 
+    MAX(Salary) AS HighestSalary,
+    MIN(Salary) AS LowestSalary
+FROM Employees;
+
+-- Combined aggregate functions
+SELECT 
+    COUNT(*) AS TotalEmployees,
+    SUM(Salary) AS TotalSalary,
+    AVG(Salary) AS AvgSalary,
+    MAX(Salary) AS MaxSalary,
+    MIN(Salary) AS MinSalary
+FROM Employees;
+
+-- Aggregate with conditions
+SELECT 
+    COUNT(CASE WHEN Salary > 60000 THEN 1 END) AS HighEarners,
+    COUNT(CASE WHEN Salary <= 60000 THEN 1 END) AS LowEarners
+FROM Employees;</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q15" class="qa-section">
+                    <h3 class="question">15. What are subqueries?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>A subquery is a query nested inside another query. It can be used in SELECT, FROM, WHERE, or HAVING clauses.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Subquery in WHERE clause
+SELECT FirstName, LastName, Salary
+FROM Employees
+WHERE Salary > (SELECT AVG(Salary) FROM Employees);
+
+-- Subquery with IN
+SELECT FirstName, LastName
+FROM Employees
+WHERE DepartmentID IN (
+    SELECT DepartmentID 
+    FROM Departments 
+    WHERE Location = 'New York'
+);
+
+-- Subquery in SELECT (scalar subquery)
+SELECT 
+    FirstName,
+    LastName,
+    Salary,
+    (SELECT AVG(Salary) FROM Employees) AS AvgSalary,
+    Salary - (SELECT AVG(Salary) FROM Employees) AS Difference
+FROM Employees;
+
+-- Subquery in FROM (derived table)
+SELECT 
+    DeptSummary.Department,
+    DeptSummary.AvgSalary
+FROM (
+    SELECT Department, AVG(Salary) AS AvgSalary
+    FROM Employees
+    GROUP BY Department
+) AS DeptSummary
+WHERE DeptSummary.AvgSalary > 55000;
+
+-- Correlated subquery
+SELECT e1.FirstName, e1.LastName, e1.Salary
+FROM Employees e1
+WHERE e1.Salary > (
+    SELECT AVG(e2.Salary)
+    FROM Employees e2
+    WHERE e2.Department = e1.Department
+);</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Questions 16-20 with brief content -->
+                <article id="q16" class="qa-section">
+                    <h3 class="question">16. What is the difference between UNION and UNION ALL?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <ul>
+                            <li><code>UNION</code>: Combines results and removes duplicates</li>
+                            <li><code>UNION ALL</code>: Combines results and keeps duplicates (faster)</li>
+                        </ul>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- UNION (removes duplicates)
+SELECT City FROM Customers
+UNION
+SELECT City FROM Suppliers
+ORDER BY City;
+
+-- UNION ALL (keeps duplicates)
+SELECT City FROM Customers
+UNION ALL
+SELECT City FROM Suppliers;</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q17" class="qa-section">
+                    <h3 class="question">17. What are indexes in SQL?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Indexes are database objects that improve query performance by providing faster data retrieval. They work like book indexes.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Create index
+CREATE INDEX idx_lastname ON Employees(LastName);
+
+-- Create unique index
+CREATE UNIQUE INDEX idx_email ON Employees(Email);
+
+-- Create composite index
+CREATE INDEX idx_name ON Employees(LastName, FirstName);
+
+-- Drop index
+DROP INDEX idx_lastname ON Employees;</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q18" class="qa-section">
+                    <h3 class="question">18. What are views in SQL?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>A view is a virtual table based on a SQL query. It doesn't store data but displays data from one or more tables.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Create view
+CREATE VIEW EmployeeDetails AS
+SELECT 
+    e.EmployeeID,
+    e.FirstName,
+    e.LastName,
+    d.DepartmentName,
+    e.Salary
+FROM Employees e
+INNER JOIN Departments d ON e.DepartmentID = d.DepartmentID;
+
+-- Use view
+SELECT * FROM EmployeeDetails WHERE Salary > 60000;</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q19" class="qa-section">
+                    <h3 class="question">19. What are stored procedures?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Stored procedures are precompiled SQL statements stored in the database that can be executed repeatedly.</p>
+                    </div>
+                </article>
+
+                <article id="q20" class="qa-section">
+                    <h3 class="question">20. What are triggers in SQL?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Triggers are special stored procedures that automatically execute when specific events occur (INSERT, UPDATE, DELETE).</p>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Advanced Level Questions -->
+            <section id="advanced">
+                <h2>Advanced Level (Questions 21-25)</h2>
+
+                <article id="q21" class="qa-section">
+                    <h3 class="question">21. What are window functions?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Window functions perform calculations across rows related to the current row without collapsing them into a single row.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- ROW_NUMBER - assign unique numbers
+SELECT 
+    FirstName,
+    LastName,
+    Salary,
+    ROW_NUMBER() OVER (ORDER BY Salary DESC) AS RowNum
+FROM Employees;
+
+-- RANK - with gaps for ties
+SELECT 
+    FirstName,
+    LastName,
+    Salary,
+    RANK() OVER (ORDER BY Salary DESC) AS Rank
+FROM Employees;
+
+-- DENSE_RANK - without gaps
+SELECT 
+    FirstName,
+    LastName,
+    Salary,
+    DENSE_RANK() OVER (ORDER BY Salary DESC) AS DenseRank
+FROM Employees;
+
+-- Partition by department
+SELECT 
+    Department,
+    FirstName,
+    LastName,
+    Salary,
+    ROW_NUMBER() OVER (PARTITION BY Department ORDER BY Salary DESC) AS DeptRank
+FROM Employees;
+
+-- Running total
+SELECT 
+    OrderDate,
+    OrderAmount,
+    SUM(OrderAmount) OVER (ORDER BY OrderDate) AS RunningTotal
+FROM Orders;</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q22" class="qa-section">
+                    <h3 class="question">22. What are CTEs (Common Table Expressions)?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>CTEs are temporary named result sets that exist only during query execution. They improve readability and can be recursive.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Basic CTE
+WITH HighEarners AS (
+    SELECT FirstName, LastName, Salary
+    FROM Employees
+    WHERE Salary > 70000
+)
+SELECT * FROM HighEarners ORDER BY Salary DESC;
+
+-- Multiple CTEs
+WITH 
+DeptAvg AS (
+    SELECT Department, AVG(Salary) AS AvgSalary
+    FROM Employees
+    GROUP BY Department
+),
+HighDepts AS (
+    SELECT Department FROM DeptAvg WHERE AvgSalary > 60000
+)
+SELECT e.FirstName, e.LastName, e.Department, e.Salary
+FROM Employees e
+INNER JOIN HighDepts h ON e.Department = h.Department;
+
+-- Recursive CTE (organizational hierarchy)
+WITH EmployeeHierarchy AS (
+    -- Anchor member
+    SELECT EmployeeID, FirstName, ManagerID, 1 AS Level
+    FROM Employees
+    WHERE ManagerID IS NULL
+    
+    UNION ALL
+    
+    -- Recursive member
+    SELECT e.EmployeeID, e.FirstName, e.ManagerID, eh.Level + 1
+    FROM Employees e
+    INNER JOIN EmployeeHierarchy eh ON e.ManagerID = eh.EmployeeID
+)
+SELECT * FROM EmployeeHierarchy;</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q23" class="qa-section">
+                    <h3 class="question">23. What are transactions in SQL?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Transactions are sequences of SQL operations treated as a single unit. They follow ACID properties (Atomicity, Consistency, Isolation, Durability).</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>SQL</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>-- Basic transaction
+BEGIN TRANSACTION;
+
+UPDATE Accounts SET Balance = Balance - 100 WHERE AccountID = 1;
+UPDATE Accounts SET Balance = Balance + 100 WHERE AccountID = 2;
+
+COMMIT;
+
+-- Transaction with error handling
+BEGIN TRANSACTION;
+
+BEGIN TRY
+    INSERT INTO Orders (CustomerID, OrderDate) VALUES (1, GETDATE());
+    INSERT INTO OrderDetails (OrderID, ProductID, Quantity) 
+        VALUES (SCOPE_IDENTITY(), 101, 5);
+    
+    COMMIT;
+END TRY
+BEGIN CATCH
+    ROLLBACK;
+    PRINT 'Transaction rolled back';
+END CATCH;
+
+-- Savepoint
+BEGIN TRANSACTION;
+UPDATE Employees SET Salary = Salary * 1.10;
+SAVE TRANSACTION SavePoint1;
+UPDATE Employees SET Bonus = 1000;
+ROLLBACK TRANSACTION SavePoint1;
+COMMIT;</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q24" class="qa-section">
+                    <h3 class="question">24. What is database normalization?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Normalization is the process of organizing data to reduce redundancy and improve data integrity. Forms include 1NF, 2NF, 3NF, and BCNF.</p>
+                        <ul>
+                            <li><strong>1NF:</strong> Eliminate repeating groups, each cell contains single value</li>
+                            <li><strong>2NF:</strong> 1NF + No partial dependencies on composite key</li>
+                            <li><strong>3NF:</strong> 2NF + No transitive dependencies</li>
+                            <li><strong>BCNF:</strong> 3NF + Every determinant is a candidate key</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article id="q25" class="qa-section">
+                    <h3 class="question">25. What are query optimization techniques?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Query optimization improves query performance. Key techniques include:</p>
+                        <ul>
+                            <li>Use indexes on frequently queried columns</li>
+                            <li>Avoid SELECT *, specify needed columns</li>
+                            <li>Use WHERE to filter early</li>
+                            <li>Use INNER JOIN instead of subqueries when possible</li>
+                            <li>Avoid functions on indexed columns in WHERE</li>
+                            <li>Use EXIST instead of IN for large datasets</li>
+                            <li>Limit result sets with TOP/LIMIT</li>
+                            <li>Use covering indexes</li>
+                            <li>Analyze query execution plans</li>
+                            <li>Update statistics regularly</li>
+                        </ul>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Summary -->
+            <section style="margin-top: 4rem; padding: 2rem; background: var(--surface-color); border-radius: 8px;">
+                <h2 class="text-center">Summary</h2>
+                <p class="text-center" style="color: var(--text-secondary);">
+                    These 25 questions cover SQL from beginner to advanced level, including basic queries, 
+                    JOINs, aggregations, subqueries, window functions, transactions, and optimization techniques.
+                </p>
+                <div style="display: flex; justify-content: center; gap: 2rem; margin-top: 2rem; flex-wrap: wrap;">
+                    <div style="text-align: center;">
+                        <strong style="display: block; font-size: 2rem; color: #00758f;">10</strong>
+                        <span style="color: var(--text-secondary);">Beginner</span>
+                    </div>
+                    <div style="text-align: center;">
+                        <strong style="display: block; font-size: 2rem; color: #00758f;">10</strong>
+                        <span style="color: var(--text-secondary);">Intermediate</span>
+                    </div>
+                    <div style="text-align: center;">
+                        <strong style="display: block; font-size: 2rem; color: #00758f;">5</strong>
+                        <span style="color: var(--text-secondary);">Advanced</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Toggle sidebar on mobile
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            sidebar.classList.toggle('open');
+        }
+
+        // Toggle navigation section
+        function toggleSection(element) {
+            element.classList.toggle('collapsed');
+            const navList = element.nextElementSibling;
+            navList.classList.toggle('collapsed');
+        }
+
+        // Copy code functionality
+        function copyCode(button) {
+            const codeBlock = button.closest('.code-block-wrapper').querySelector('code');
+            const text = codeBlock.textContent;
+            
+            navigator.clipboard.writeText(text).then(() => {
+                button.textContent = 'Copied!';
+                button.classList.add('copied');
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                    button.classList.remove('copied');
+                }, 2000);
+            });
+        }
+
+        // Highlight active nav link
+        function highlightActiveLink() {
+            const navLinks = document.querySelectorAll('.nav-list a');
+            const sections = document.querySelectorAll('.qa-section');
+            
+            let currentSection = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.pageYOffset >= (sectionTop - 100)) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${currentSection}`) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('.nav-list a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const targetId = link.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    
+                    // Close sidebar on mobile after clicking
+                    if (window.innerWidth <= 768) {
+                        document.getElementById('sidebar').classList.remove('open');
+                    }
+                }
+            });
+        });
+
+        // Listen to scroll for active link highlighting
+        window.addEventListener('scroll', highlightActiveLink);
+        
+        // Initial highlight
+        highlightActiveLink();
+
+        // Close sidebar when clicking outside on mobile
+        document.addEventListener('click', (e) => {
+            const sidebar = document.getElementById('sidebar');
+            const menuBtn = document.querySelector('.mobile-menu-btn');
+            
+            if (window.innerWidth <= 768 && 
+                sidebar.classList.contains('open') && 
+                !sidebar.contains(e.target) && 
+                e.target !== menuBtn) {
+                sidebar.classList.remove('open');
+            }
+        });
+    </script>
+</body>
+</html>
+

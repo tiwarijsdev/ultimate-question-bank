@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Comprehensive Q&A collection for JavaScript, ReactJS, and .NET developers">
+    <title>Developer Q&A Hub - JavaScript, ReactJS, .NET</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="landing-container">
+        <!-- Header Section -->
+        <header class="landing-header">
+            <h1>Developer Q&A Hub</h1>
+            <p>Your comprehensive resource for JavaScript, ReactJS, and .NET questions with detailed answers and examples</p>
+        </header>
+
+        <!-- Topics Container -->
+        <main class="topics-container">
+            <h2 class="text-center mb-4">Choose Your Topic</h2>
+            
+            <div class="topics-grid">
+                <!-- JavaScript Card -->
+                <div class="topic-card" onclick="location.href='javascript.html'">
+                    <span class="badge">50 Questions</span>
+                    <h3>JavaScript</h3>
+                    <p>
+                        Master JavaScript fundamentals and advanced concepts. From data types and closures 
+                        to async/await, promises, and the event loop. Covers beginner to mid-advanced topics.
+                    </p>
+                    <div style="margin-top: 1rem;">
+                        <strong style="color: var(--text-primary); font-size: 0.875rem;">Topics Include:</strong>
+                        <ul style="margin-top: 0.5rem; font-size: 0.875rem; color: var(--text-secondary);">
+                            <li>Variables, Data Types & Operators</li>
+                            <li>Functions, Closures & Arrow Functions</li>
+                            <li>Promises, Async/Await & Event Loop</li>
+                            <li>ES6+ Features & Modern JavaScript</li>
+                            <li>Array Methods, Map, Set & More</li>
+                        </ul>
+                    </div>
+                    <a href="javascript.html" class="btn">Start Learning →</a>
+                </div>
+
+                <!-- ReactJS Card -->
+                <div class="topic-card" onclick="location.href='reactjs.html'">
+                    <span class="badge" style="background: #61dafb;">50 Questions</span>
+                    <h3>ReactJS</h3>
+                    <p>
+                        Deep dive into React fundamentals and advanced patterns. Learn about components, hooks, 
+                        state management, context API, and performance optimization techniques.
+                    </p>
+                    <div style="margin-top: 1rem;">
+                        <strong style="color: var(--text-primary); font-size: 0.875rem;">Topics Will Include:</strong>
+                        <ul style="margin-top: 0.5rem; font-size: 0.875rem; color: var(--text-secondary);">
+                            <li>Components & JSX Fundamentals</li>
+                            <li>Hooks (useState, useEffect, useContext)</li>
+                            <li>State Management & Props</li>
+                            <li>React Router & Navigation</li>
+                            <li>Performance & Optimization</li>
+                        </ul>
+                    </div>
+                    <a href="reactjs.html" class="btn" style="background: #61dafb; color: #282c34;">Start Learning →</a>
+                </div>
+
+                <!-- .NET Card -->
+                <div class="topic-card" onclick="location.href='dotnet.html'">
+                    <span class="badge" style="background: #512bd4;">50 Questions</span>
+                    <h3>.NET / C#</h3>
+                    <p>
+                        Explore .NET and C# programming concepts. From basic syntax and OOP principles 
+                        to LINQ, async programming, and building robust applications with .NET Core.
+                    </p>
+                    <div style="margin-top: 1rem;">
+                        <strong style="color: var(--text-primary); font-size: 0.875rem;">Topics Include:</strong>
+                        <ul style="margin-top: 0.5rem; font-size: 0.875rem; color: var(--text-secondary);">
+                            <li>C# Language Fundamentals</li>
+                            <li>Object-Oriented Programming</li>
+                            <li>LINQ & Entity Framework</li>
+                            <li>Async/Await & Task Programming</li>
+                            <li>ASP.NET Core & Web APIs</li>
+                        </ul>
+                    </div>
+                    <a href="dotnet.html" class="btn" style="background: #512bd4;">Start Learning →</a>
+                </div>
+
+                <!-- SQL Card -->
+                <div class="topic-card" onclick="location.href='sql.html'">
+                    <span class="badge" style="background: #00758f;">25 Questions</span>
+                    <h3>SQL</h3>
+                    <p>
+                        Master SQL database queries and operations. Learn SELECT, JOINs, aggregations, 
+                        subqueries, transactions, window functions, and query optimization techniques.
+                    </p>
+                    <div style="margin-top: 1rem;">
+                        <strong style="color: var(--text-primary); font-size: 0.875rem;">Topics Include:</strong>
+                        <ul style="margin-top: 0.5rem; font-size: 0.875rem; color: var(--text-secondary);">
+                            <li>SELECT, INSERT, UPDATE, DELETE</li>
+                            <li>JOINs (INNER, LEFT, RIGHT, FULL)</li>
+                            <li>GROUP BY, HAVING & Aggregations</li>
+                            <li>Subqueries & CTEs</li>
+                            <li>Window Functions & Optimization</li>
+                        </ul>
+                    </div>
+                    <a href="sql.html" class="btn" style="background: #00758f;">Start Learning →</a>
+                </div>
+
+                <!-- Logical Questions Card -->
+                <div class="topic-card" onclick="location.href='logical.html'">
+                    <span class="badge" style="background: #ff6b6b;">50 Challenges</span>
+                    <h3>🧠 Logical Questions</h3>
+                    <p>
+                        Test your problem-solving skills with real-world coding challenges. All questions listed first, 
+                        then answers - perfect for self-assessment and interview preparation!
+                    </p>
+                    <div style="margin-top: 1rem;">
+                        <strong style="color: var(--text-primary); font-size: 0.875rem;">Question Distribution:</strong>
+                        <ul style="margin-top: 0.5rem; font-size: 0.875rem; color: var(--text-secondary);">
+                            <li>15 JavaScript logical problems</li>
+                            <li>15 .NET/C# coding challenges</li>
+                            <li>10 React component challenges</li>
+                            <li>10 SQL query problems</li>
+                            <li>Exam-style: Questions → Answers</li>
+                        </ul>
+                    </div>
+                    <a href="logical.html" class="btn" style="background: #ff6b6b;">Test Yourself →</a>
+                </div>
+            </div>
+
+            <!-- Additional Info Section -->
+            <div style="margin-top: 4rem; text-align: center; max-width: 900px; margin-left: auto; margin-right: auto;">
+                <h3 style="color: var(--text-primary); margin-bottom: 1rem;">Why Use This Resource?</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                    <div>
+                        <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">📚</div>
+                        <h4 style="color: var(--text-primary); margin-bottom: 0.5rem;">Comprehensive</h4>
+                        <p style="font-size: 0.875rem;">225 total questions with detailed answers and examples</p>
+                    </div>
+                    <div>
+                        <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">🎯</div>
+                        <h4 style="color: var(--text-primary); margin-bottom: 0.5rem;">Practical</h4>
+                        <p style="font-size: 0.875rem;">Code examples you can run and learn from immediately</p>
+                    </div>
+                    <div>
+                        <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">📱</div>
+                        <h4 style="color: var(--text-primary); margin-bottom: 0.5rem;">Easy Navigation</h4>
+                        <p style="font-size: 0.875rem;">Sidebar navigation for quick access to any topic</p>
+                    </div>
+                    <div>
+                        <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">🚀</div>
+                        <h4 style="color: var(--text-primary); margin-bottom: 0.5rem;">Progressive</h4>
+                        <p style="font-size: 0.875rem;">From beginner to advanced topics, learn at your pace</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 Developer Q&A Hub. All rights reserved. | Created for learning purposes</p>
+        </footer>
+    </div>
+</body>
+</html>
+

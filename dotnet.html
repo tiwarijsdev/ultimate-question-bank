@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="50 .NET and C# Questions with Answers and Examples - From Beginner to Advanced">
+    <title>.NET / C# Q&A - 50 Questions with Examples</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Mobile Menu Button -->
+    <button class="mobile-menu-btn" onclick="toggleSidebar()">
+        ☰ Menu
+    </button>
+
+    <div class="qa-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="back-link">← Back to Home</a>
+                <h2>.NET / C# Q&A</h2>
+            </div>
+
+            <!-- Beginner Section -->
+            <nav class="nav-section">
+                <div class="nav-section-title" onclick="toggleSection(this)">
+                    <span>Beginner (1-20)</span>
+                    <span class="toggle">▼</span>
+                </div>
+                <ul class="nav-list">
+                    <li><a href="#q1">1. What is C#?</a></li>
+                    <li><a href="#q2">2. What is .NET?</a></li>
+                    <li><a href="#q3">3. Data types in C#</a></li>
+                    <li><a href="#q4">4. var vs dynamic</a></li>
+                    <li><a href="#q5">5. Value types vs Reference types</a></li>
+                    <li><a href="#q6">6. String vs StringBuilder</a></li>
+                    <li><a href="#q7">7. Arrays in C#</a></li>
+                    <li><a href="#q8">8. Methods in C#</a></li>
+                    <li><a href="#q9">9. Classes and Objects</a></li>
+                    <li><a href="#q10">10. Constructors</a></li>
+                    <li><a href="#q11">11. Properties</a></li>
+                    <li><a href="#q12">12. Access modifiers</a></li>
+                    <li><a href="#q13">13. Inheritance</a></li>
+                    <li><a href="#q14">14. Polymorphism</a></li>
+                    <li><a href="#q15">15. Encapsulation</a></li>
+                    <li><a href="#q16">16. Abstraction</a></li>
+                    <li><a href="#q17">17. Interfaces</a></li>
+                    <li><a href="#q18">18. Abstract classes</a></li>
+                    <li><a href="#q19">19. Sealed classes</a></li>
+                    <li><a href="#q20">20. Static classes</a></li>
+                </ul>
+            </nav>
+
+            <!-- Intermediate Section -->
+            <nav class="nav-section">
+                <div class="nav-section-title" onclick="toggleSection(this)">
+                    <span>Intermediate (21-40)</span>
+                    <span class="toggle">▼</span>
+                </div>
+                <ul class="nav-list">
+                    <li><a href="#q21">21. Generics</a></li>
+                    <li><a href="#q22">22. Collections</a></li>
+                    <li><a href="#q23">23. List vs Array</a></li>
+                    <li><a href="#q24">24. Dictionary</a></li>
+                    <li><a href="#q25">25. LINQ basics</a></li>
+                    <li><a href="#q26">26. LINQ methods</a></li>
+                    <li><a href="#q27">27. Lambda expressions</a></li>
+                    <li><a href="#q28">28. Delegates</a></li>
+                    <li><a href="#q29">29. Events</a></li>
+                    <li><a href="#q30">30. Exception handling</a></li>
+                    <li><a href="#q31">31. Custom exceptions</a></li>
+                    <li><a href="#q32">32. Nullable types</a></li>
+                    <li><a href="#q33">33. Extension methods</a></li>
+                    <li><a href="#q34">34. Partial classes</a></li>
+                    <li><a href="#q35">35. Indexers</a></li>
+                    <li><a href="#q36">36. Operator overloading</a></li>
+                    <li><a href="#q37">37. IEnumerable vs IQueryable</a></li>
+                    <li><a href="#q38">38. IDisposable interface</a></li>
+                    <li><a href="#q39">39. Using statement</a></li>
+                    <li><a href="#q40">40. File I/O</a></li>
+                </ul>
+            </nav>
+
+            <!-- Advanced Section -->
+            <nav class="nav-section">
+                <div class="nav-section-title" onclick="toggleSection(this)">
+                    <span>Advanced (41-50)</span>
+                    <span class="toggle">▼</span>
+                </div>
+                <ul class="nav-list">
+                    <li><a href="#q41">41. Async/Await</a></li>
+                    <li><a href="#q42">42. Task Parallel Library</a></li>
+                    <li><a href="#q43">43. Entity Framework</a></li>
+                    <li><a href="#q44">44. Code First approach</a></li>
+                    <li><a href="#q45">45. Dependency Injection</a></li>
+                    <li><a href="#q46">46. Middleware in ASP.NET</a></li>
+                    <li><a href="#q47">47. RESTful Web APIs</a></li>
+                    <li><a href="#q48">48. Authentication & Authorization</a></li>
+                    <li><a href="#q49">49. SOLID principles</a></li>
+                    <li><a href="#q50">50. Design patterns</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="content-header">
+                <h1>50 .NET / C# Questions with Answers and Examples</h1>
+                <p class="subtitle">Comprehensive guide from beginner to advanced level</p>
+            </div>
+
+            <!-- Beginner Level Questions -->
+            <section id="beginner">
+                <h2>Beginner Level (Questions 1-20)</h2>
+
+                <article id="q1" class="qa-section">
+                    <h3 class="question">1. What is C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>C# is a modern, object-oriented programming language developed by Microsoft. It runs on the .NET platform and is used for building various types of applications including web, desktop, mobile, and games.</p>
+                        <strong>Key Features:</strong>
+                        <ul>
+                            <li>Strongly typed language</li>
+                            <li>Object-oriented programming support</li>
+                            <li>Automatic memory management (Garbage Collection)</li>
+                            <li>Rich standard library</li>
+                            <li>Cross-platform with .NET Core/.NET 5+</li>
+                        </ul>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>using System;
+
+namespace HelloWorld
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hello, World!");
+            Console.WriteLine("Welcome to C# programming");
+        }
+    }
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q2" class="qa-section">
+                    <h3 class="question">2. What is .NET?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>.NET is a free, open-source developer platform for building many types of applications. It includes the runtime, libraries, and tools to build and run applications.</p>
+                        <strong>.NET Versions:</strong>
+                        <ul>
+                            <li>.NET Framework (Windows only, legacy)</li>
+                            <li>.NET Core (cross-platform, modern)</li>
+                            <li>.NET 5+ (unified platform, current)</li>
+                        </ul>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>// Using .NET libraries
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+class Program
+{
+    static void Main()
+    {
+        // Using built-in .NET types and methods
+        List&lt;int&gt; numbers = new List&lt;int&gt; { 1, 2, 3, 4, 5 };
+        int sum = numbers.Sum();
+        Console.WriteLine($"Sum: {sum}");
+    }
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q3" class="qa-section">
+                    <h3 class="question">3. What are the different data types in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>C# has value types (stored on stack) and reference types (stored on heap).</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>// Value Types
+int age = 25;                    // Integer
+double salary = 50000.50;        // Double-precision float
+decimal price = 19.99m;          // Decimal (for financial calculations)
+bool isActive = true;            // Boolean
+char grade = 'A';                // Character
+byte level = 255;                // Byte (0-255)
+
+// Reference Types
+string name = "John Doe";        // String
+object obj = new object();       // Base object type
+int[] numbers = { 1, 2, 3 };     // Array
+
+// Nullable Value Types
+int? nullableInt = null;         // Nullable integer
+bool? nullableBool = null;       // Nullable boolean
+
+// Display sizes
+Console.WriteLine($"int: {sizeof(int)} bytes");      // 4 bytes
+Console.WriteLine($"double: {sizeof(double)} bytes"); // 8 bytes
+Console.WriteLine($"decimal: {sizeof(decimal)} bytes"); // 16 bytes</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q4" class="qa-section">
+                    <h3 class="question">4. What is the difference between var and dynamic?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <ul>
+                            <li><code>var</code>: Statically typed (type determined at compile time)</li>
+                            <li><code>dynamic</code>: Dynamically typed (type determined at runtime)</li>
+                        </ul>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>// var - compile-time type inference
+var number = 10;           // Compiler infers int
+var name = "John";         // Compiler infers string
+// number = "text";        // ERROR: Cannot assign string to int
+
+// dynamic - runtime type determination
+dynamic value = 10;        // Type is dynamic
+Console.WriteLine(value);  // 10
+value = "Hello";           // OK - can change type at runtime
+Console.WriteLine(value);  // Hello
+
+// var must be initialized
+// var x;                  // ERROR: Implicitly-typed variables must be initialized
+
+// dynamic can be uninitialized
+dynamic y;
+y = 100;</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q5" class="qa-section">
+                    <h3 class="question">5. What is the difference between value types and reference types?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <ul>
+                            <li><strong>Value types:</strong> Store data directly, stored on stack, faster access</li>
+                            <li><strong>Reference types:</strong> Store reference to data, stored on heap, allow null</li>
+                        </ul>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>// Value Type Example
+int a = 10;
+int b = a;     // Copy the value
+b = 20;        // Changing b doesn't affect a
+Console.WriteLine($"a: {a}, b: {b}"); // a: 10, b: 20
+
+// Reference Type Example
+int[] arr1 = { 1, 2, 3 };
+int[] arr2 = arr1;     // Copy the reference
+arr2[0] = 100;         // Changing arr2 affects arr1
+Console.WriteLine($"arr1[0]: {arr1[0]}"); // arr1[0]: 100
+
+// Class (Reference Type)
+class Person
+{
+    public string Name { get; set; }
+}
+
+Person person1 = new Person { Name = "John" };
+Person person2 = person1;    // Both point to same object
+person2.Name = "Jane";
+Console.WriteLine(person1.Name); // Jane</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q6" class="qa-section">
+                    <h3 class="question">6. What is the difference between String and StringBuilder?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <ul>
+                            <li><code>String</code>: Immutable (cannot be changed after creation)</li>
+                            <li><code>StringBuilder</code>: Mutable (can be modified efficiently)</li>
+                        </ul>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>using System;
+using System.Text;
+
+// String (immutable)
+string str = "Hello";
+str += " World";  // Creates a new string object
+str += "!";       // Creates another new string object
+
+// StringBuilder (mutable)
+StringBuilder sb = new StringBuilder("Hello");
+sb.Append(" World");  // Modifies existing object
+sb.Append("!");       // Modifies existing object
+string result = sb.ToString();
+
+// Performance comparison
+// Bad - creates many string objects
+string bad = "";
+for (int i = 0; i < 1000; i++)
+{
+    bad += i.ToString(); // Creates 1000 new strings
+}
+
+// Good - efficient string building
+StringBuilder good = new StringBuilder();
+for (int i = 0; i < 1000; i++)
+{
+    good.Append(i); // Modifies same object
+}
+string goodResult = good.ToString();</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q7" class="qa-section">
+                    <h3 class="question">7. What are arrays in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Arrays are fixed-size collections of elements of the same type. C# supports single-dimensional, multi-dimensional, and jagged arrays.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>// Single-dimensional array
+int[] numbers = new int[5];        // Size 5
+int[] nums = { 1, 2, 3, 4, 5 };   // Initialize with values
+
+// Accessing elements
+Console.WriteLine(nums[0]);        // 1
+nums[2] = 10;                      // Modify element
+
+// Multi-dimensional array (matrix)
+int[,] matrix = new int[3, 3];
+int[,] grid = {
+    { 1, 2, 3 },
+    { 4, 5, 6 },
+    { 7, 8, 9 }
+};
+Console.WriteLine(grid[1, 1]);     // 5
+
+// Jagged array (array of arrays)
+int[][] jagged = new int[3][];
+jagged[0] = new int[] { 1, 2 };
+jagged[1] = new int[] { 3, 4, 5 };
+jagged[2] = new int[] { 6 };
+
+// Array properties and methods
+Console.WriteLine(nums.Length);     // 5
+Array.Sort(nums);                   // Sort array
+Array.Reverse(nums);                // Reverse array</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q8" class="qa-section">
+                    <h3 class="question">8. What are methods in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Methods are blocks of code that perform specific tasks. They can have parameters, return values, and different access modifiers.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>class Calculator
+{
+    // Method with return value
+    public int Add(int a, int b)
+    {
+        return a + b;
+    }
+
+    // Method with no return value (void)
+    public void PrintSum(int a, int b)
+    {
+        Console.WriteLine($"Sum: {a + b}");
+    }
+
+    // Method with default parameters
+    public int Multiply(int a, int b = 2)
+    {
+        return a * b;
+    }
+
+    // Method with params keyword (variable arguments)
+    public int Sum(params int[] numbers)
+    {
+        int total = 0;
+        foreach (int num in numbers)
+        {
+            total += num;
+        }
+        return total;
+    }
+
+    // Method overloading (same name, different parameters)
+    public int Add(int a, int b, int c)
+    {
+        return a + b + c;
+    }
+}
+
+// Usage
+Calculator calc = new Calculator();
+int result = calc.Add(5, 3);              // 8
+calc.PrintSum(10, 20);                    // Sum: 30
+int mult = calc.Multiply(5);              // 10 (uses default)
+int sum = calc.Sum(1, 2, 3, 4, 5);       // 15</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q9" class="qa-section">
+                    <h3 class="question">9. What are classes and objects in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>A class is a blueprint for creating objects. An object is an instance of a class containing data (fields) and behavior (methods).</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>// Class definition
+class Person
+{
+    // Fields (private by convention)
+    private string name;
+    private int age;
+
+    // Properties
+    public string Name 
+    { 
+        get { return name; }
+        set { name = value; }
+    }
+
+    public int Age 
+    { 
+        get { return age; }
+        set 
+        { 
+            if (value >= 0) age = value;
+        }
+    }
+
+    // Method
+    public void Introduce()
+    {
+        Console.WriteLine($"Hi, I'm {Name}, {Age} years old.");
+    }
+}
+
+// Creating objects
+Person person1 = new Person();
+person1.Name = "Alice";
+person1.Age = 25;
+person1.Introduce();  // Hi, I'm Alice, 25 years old.
+
+Person person2 = new Person();
+person2.Name = "Bob";
+person2.Age = 30;
+person2.Introduce();  // Hi, I'm Bob, 30 years old.</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q10" class="qa-section">
+                    <h3 class="question">10. What are constructors in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Constructors are special methods called when creating an object. They initialize the object's state.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>class Employee
+{
+    public string Name { get; set; }
+    public int Id { get; set; }
+    public decimal Salary { get; set; }
+
+    // Default constructor
+    public Employee()
+    {
+        Name = "Unknown";
+        Id = 0;
+        Salary = 0;
+    }
+
+    // Parameterized constructor
+    public Employee(string name, int id)
+    {
+        Name = name;
+        Id = id;
+        Salary = 0;
+    }
+
+    // Constructor with all parameters
+    public Employee(string name, int id, decimal salary)
+    {
+        Name = name;
+        Id = id;
+        Salary = salary;
+    }
+
+    // Constructor chaining
+    public Employee(string name) : this(name, 0)
+    {
+        // Calls constructor with 2 parameters
+    }
+}
+
+// Usage
+Employee emp1 = new Employee();                    // Default
+Employee emp2 = new Employee("Alice", 101);        // Partial
+Employee emp3 = new Employee("Bob", 102, 50000);   // Full</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Questions 11-20 with brief answers -->
+                <article id="q11" class="qa-section">
+                    <h3 class="question">11. What are properties in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Properties provide a flexible mechanism to read, write, or compute the values of private fields using get and set accessors.</p>
+                    </div>
+                </article>
+
+                <article id="q12" class="qa-section">
+                    <h3 class="question">12. What are access modifiers in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Access modifiers control the visibility of classes, methods, and properties: <code>public</code>, <code>private</code>, <code>protected</code>, <code>internal</code>, <code>protected internal</code>.</p>
+                    </div>
+                </article>
+
+                <article id="q13" class="qa-section">
+                    <h3 class="question">13. What is inheritance in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Inheritance allows a class to inherit members from another class. C# supports single inheritance.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>// Base class
+class Animal
+{
+    public string Name { get; set; }
+
+    public void Eat()
+    {
+        Console.WriteLine($"{Name} is eating.");
+    }
+}
+
+// Derived class
+class Dog : Animal
+{
+    public void Bark()
+    {
+        Console.WriteLine($"{Name} is barking!");
+    }
+}
+
+// Usage
+Dog dog = new Dog();
+dog.Name = "Buddy";
+dog.Eat();   // Inherited method
+dog.Bark();  // Own method</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q14" class="qa-section">
+                    <h3 class="question">14. What is polymorphism in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Polymorphism allows objects of different types to be treated as objects of a common base type. Achieved through method overriding and interfaces.</p>
+                    </div>
+                </article>
+
+                <article id="q15" class="qa-section">
+                    <h3 class="question">15. What is encapsulation in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Encapsulation is bundling data and methods that operate on that data within a class, hiding internal details using access modifiers.</p>
+                    </div>
+                </article>
+
+                <article id="q16" class="qa-section">
+                    <h3 class="question">16. What is abstraction in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Abstraction hides complex implementation details and shows only essential features using abstract classes and interfaces.</p>
+                    </div>
+                </article>
+
+                <article id="q17" class="qa-section">
+                    <h3 class="question">17. What are interfaces in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Interfaces define a contract that classes must implement. They contain method signatures without implementation.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>// Interface definition
+interface IShape
+{
+    double CalculateArea();
+    double CalculatePerimeter();
+}
+
+// Class implementing interface
+class Circle : IShape
+{
+    public double Radius { get; set; }
+
+    public double CalculateArea()
+    {
+        return Math.PI * Radius * Radius;
+    }
+
+    public double CalculatePerimeter()
+    {
+        return 2 * Math.PI * Radius;
+    }
+}
+
+// Usage
+IShape shape = new Circle { Radius = 5 };
+Console.WriteLine($"Area: {shape.CalculateArea()}");</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q18" class="qa-section">
+                    <h3 class="question">18. What are abstract classes in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Abstract classes cannot be instantiated and may contain abstract methods (without implementation) that must be implemented by derived classes.</p>
+                    </div>
+                </article>
+
+                <article id="q19" class="qa-section">
+                    <h3 class="question">19. What are sealed classes in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Sealed classes cannot be inherited. They are used to prevent further inheritance of a class.</p>
+                    </div>
+                </article>
+
+                <article id="q20" class="qa-section">
+                    <h3 class="question">20. What are static classes in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Static classes cannot be instantiated and can only contain static members. Useful for utility classes.</p>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Intermediate Level Questions -->
+            <section id="intermediate">
+                <h2>Intermediate Level (Questions 21-40)</h2>
+
+                <article id="q21" class="qa-section">
+                    <h3 class="question">21. What are generics in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Generics allow you to define type-safe classes, methods, and interfaces without committing to a specific data type.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>// Generic class
+class Box&lt;T&gt;
+{
+    public T Value { get; set; }
+
+    public void Display()
+    {
+        Console.WriteLine($"Value: {Value}");
+    }
+}
+
+// Generic method
+public T GetMax&lt;T&gt;(T a, T b) where T : IComparable&lt;T&gt;
+{
+    return a.CompareTo(b) > 0 ? a : b;
+}
+
+// Usage
+Box&lt;int&gt; intBox = new Box&lt;int&gt; { Value = 10 };
+Box&lt;string&gt; strBox = new Box&lt;string&gt; { Value = "Hello" };
+
+int max = GetMax(5, 10);           // 10
+string maxStr = GetMax("a", "z");   // "z"
+
+// Generic constraints
+class Repository&lt;T&gt; where T : class, new()
+{
+    public T Create()
+    {
+        return new T();
+    }
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q22" class="qa-section">
+                    <h3 class="question">22. What are collections in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Collections are classes that store and manage groups of objects. Common collections include List, Dictionary, Queue, Stack, and HashSet.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>using System.Collections.Generic;
+
+// List (dynamic array)
+List&lt;int&gt; numbers = new List&lt;int&gt; { 1, 2, 3 };
+numbers.Add(4);
+numbers.Remove(2);
+
+// Dictionary (key-value pairs)
+Dictionary&lt;string, int&gt; ages = new Dictionary&lt;string, int&gt;
+{
+    { "Alice", 25 },
+    { "Bob", 30 }
+};
+ages["Charlie"] = 35;
+
+// Queue (FIFO)
+Queue&lt;string&gt; queue = new Queue&lt;string&gt;();
+queue.Enqueue("First");
+queue.Enqueue("Second");
+string first = queue.Dequeue();
+
+// Stack (LIFO)
+Stack&lt;int&gt; stack = new Stack&lt;int&gt;();
+stack.Push(1);
+stack.Push(2);
+int top = stack.Pop();
+
+// HashSet (unique values)
+HashSet&lt;int&gt; uniqueNumbers = new HashSet&lt;int&gt; { 1, 2, 3 };
+uniqueNumbers.Add(2); // Won't add duplicate</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q23" class="qa-section">
+                    <h3 class="question">23. What is the difference between List and Array?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <ul>
+                            <li><strong>Array:</strong> Fixed size, faster access, less memory overhead</li>
+                            <li><strong>List:</strong> Dynamic size, more flexible, built-in methods</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article id="q24" class="qa-section">
+                    <h3 class="question">24. What is a Dictionary in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Dictionary is a collection of key-value pairs with fast lookup by key. Keys must be unique.</p>
+                    </div>
+                </article>
+
+                <article id="q25" class="qa-section">
+                    <h3 class="question">25. What is LINQ in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>LINQ (Language Integrated Query) provides a consistent way to query different data sources using a SQL-like syntax.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>using System.Linq;
+
+int[] numbers = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
+
+// Query syntax
+var evenNumbers = from num in numbers
+                  where num % 2 == 0
+                  select num;
+
+// Method syntax
+var evenNumbers2 = numbers.Where(n => n % 2 == 0);
+
+// Complex query
+List&lt;Person&gt; people = new List&lt;Person&gt;
+{
+    new Person { Name = "Alice", Age = 25 },
+    new Person { Name = "Bob", Age = 30 },
+    new Person { Name = "Charlie", Age = 25 }
+};
+
+var adults = people
+    .Where(p => p.Age >= 18)
+    .OrderBy(p => p.Name)
+    .Select(p => new { p.Name, p.Age })
+    .ToList();</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Questions 26-40 with brief answers -->
+                <article id="q26" class="qa-section">
+                    <h3 class="question">26. What are common LINQ methods?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Common LINQ methods include <code>Where</code>, <code>Select</code>, <code>OrderBy</code>, <code>GroupBy</code>, <code>First</code>, <code>Any</code>, <code>All</code>, <code>Sum</code>, <code>Average</code>, <code>Count</code>.</p>
+                    </div>
+                </article>
+
+                <article id="q27" class="qa-section">
+                    <h3 class="question">27. What are lambda expressions?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Lambda expressions are anonymous functions used to create delegates or expression tree types. Syntax: <code>(parameters) => expression</code></p>
+                    </div>
+                </article>
+
+                <article id="q28" class="qa-section">
+                    <h3 class="question">28. What are delegates in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Delegates are type-safe function pointers that reference methods with a specific signature.</p>
+                    </div>
+                </article>
+
+                <article id="q29" class="qa-section">
+                    <h3 class="question">29. What are events in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Events are a way for a class to notify other classes when something of interest occurs. Built on delegates.</p>
+                    </div>
+                </article>
+
+                <article id="q30" class="qa-section">
+                    <h3 class="question">30. How does exception handling work in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Exception handling uses <code>try-catch-finally</code> blocks to handle runtime errors gracefully.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>try
+{
+    int result = 10 / 0; // Throws DivideByZeroException
+}
+catch (DivideByZeroException ex)
+{
+    Console.WriteLine($"Error: {ex.Message}");
+}
+catch (Exception ex) // Catch all exceptions
+{
+    Console.WriteLine($"Unexpected error: {ex.Message}");
+}
+finally
+{
+    // Always executes
+    Console.WriteLine("Cleanup code");
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q31" class="qa-section">
+                    <h3 class="question">31. How do you create custom exceptions?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Create custom exceptions by inheriting from the <code>Exception</code> class.</p>
+                    </div>
+                </article>
+
+                <article id="q32" class="qa-section">
+                    <h3 class="question">32. What are nullable types in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Nullable types allow value types to have a null value using <code>?</code> syntax: <code>int?</code>, <code>bool?</code></p>
+                    </div>
+                </article>
+
+                <article id="q33" class="qa-section">
+                    <h3 class="question">33. What are extension methods?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Extension methods add new methods to existing types without modifying the original type.</p>
+                    </div>
+                </article>
+
+                <article id="q34" class="qa-section">
+                    <h3 class="question">34. What are partial classes?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Partial classes allow a class definition to be split across multiple files.</p>
+                    </div>
+                </article>
+
+                <article id="q35" class="qa-section">
+                    <h3 class="question">35. What are indexers in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Indexers allow objects to be indexed like arrays using the <code>this[]</code> syntax.</p>
+                    </div>
+                </article>
+
+                <article id="q36" class="qa-section">
+                    <h3 class="question">36. What is operator overloading?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Operator overloading allows custom types to define behavior for operators like <code>+</code>, <code>-</code>, <code>==</code>.</p>
+                    </div>
+                </article>
+
+                <article id="q37" class="qa-section">
+                    <h3 class="question">37. What is the difference between IEnumerable and IQueryable?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <ul>
+                            <li><code>IEnumerable</code>: In-memory collections, LINQ to Objects</li>
+                            <li><code>IQueryable</code>: Database queries, LINQ to SQL/Entity Framework</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article id="q38" class="qa-section">
+                    <h3 class="question">38. What is the IDisposable interface?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>IDisposable provides a mechanism for releasing unmanaged resources through the <code>Dispose()</code> method.</p>
+                    </div>
+                </article>
+
+                <article id="q39" class="qa-section">
+                    <h3 class="question">39. What is the using statement?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>The <code>using</code> statement ensures that <code>Dispose()</code> is called on IDisposable objects even if an exception occurs.</p>
+                    </div>
+                </article>
+
+                <article id="q40" class="qa-section">
+                    <h3 class="question">40. How do you perform file I/O in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Use classes in <code>System.IO</code> namespace like <code>File</code>, <code>FileStream</code>, <code>StreamReader</code>, <code>StreamWriter</code>.</p>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Advanced Level Questions -->
+            <section id="advanced">
+                <h2>Advanced Level (Questions 41-50)</h2>
+
+                <article id="q41" class="qa-section">
+                    <h3 class="question">41. What is async/await in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p><code>async</code> and <code>await</code> keywords enable asynchronous programming, allowing non-blocking operations.</p>
+                        <strong>Example:</strong>
+                        <div class="code-block-wrapper">
+                            <div class="code-header">
+                                <span>C#</span>
+                                <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                            </div>
+                            <pre><code>using System.Net.Http;
+using System.Threading.Tasks;
+
+public async Task&lt;string&gt; FetchDataAsync(string url)
+{
+    using (HttpClient client = new HttpClient())
+    {
+        string result = await client.GetStringAsync(url);
+        return result;
+    }
+}
+
+// Usage
+public async Task ProcessData()
+{
+    string data = await FetchDataAsync("https://api.example.com");
+    Console.WriteLine(data);
+}
+
+// Multiple async operations
+public async Task ProcessMultiple()
+{
+    Task&lt;string&gt; task1 = FetchDataAsync("url1");
+    Task&lt;string&gt; task2 = FetchDataAsync("url2");
+    
+    await Task.WhenAll(task1, task2);
+    
+    Console.WriteLine(task1.Result);
+    Console.WriteLine(task2.Result);
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="q42" class="qa-section">
+                    <h3 class="question">42. What is the Task Parallel Library (TPL)?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>TPL simplifies parallel and concurrent programming with <code>Task</code> class and parallel loops.</p>
+                    </div>
+                </article>
+
+                <article id="q43" class="qa-section">
+                    <h3 class="question">43. What is Entity Framework?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Entity Framework is an ORM (Object-Relational Mapper) that enables developers to work with databases using .NET objects.</p>
+                    </div>
+                </article>
+
+                <article id="q44" class="qa-section">
+                    <h3 class="question">44. What is Code First approach in Entity Framework?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Code First allows you to define your model using C# classes, and EF creates the database schema from those classes.</p>
+                    </div>
+                </article>
+
+                <article id="q45" class="qa-section">
+                    <h3 class="question">45. What is Dependency Injection?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Dependency Injection is a design pattern where dependencies are provided to a class rather than the class creating them itself.</p>
+                    </div>
+                </article>
+
+                <article id="q46" class="qa-section">
+                    <h3 class="question">46. What is middleware in ASP.NET Core?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Middleware are components assembled into an application pipeline to handle requests and responses.</p>
+                    </div>
+                </article>
+
+                <article id="q47" class="qa-section">
+                    <h3 class="question">47. How do you create RESTful Web APIs in .NET?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Use ASP.NET Core Web API with controllers decorated with routing attributes to create RESTful endpoints.</p>
+                    </div>
+                </article>
+
+                <article id="q48" class="qa-section">
+                    <h3 class="question">48. What is authentication and authorization in ASP.NET?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <ul>
+                            <li><strong>Authentication:</strong> Verifying user identity (who you are)</li>
+                            <li><strong>Authorization:</strong> Verifying user permissions (what you can do)</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article id="q49" class="qa-section">
+                    <h3 class="question">49. What are SOLID principles?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>SOLID is an acronym for five design principles:</p>
+                        <ul>
+                            <li><strong>S</strong> - Single Responsibility Principle</li>
+                            <li><strong>O</strong> - Open/Closed Principle</li>
+                            <li><strong>L</strong> - Liskov Substitution Principle</li>
+                            <li><strong>I</strong> - Interface Segregation Principle</li>
+                            <li><strong>D</strong> - Dependency Inversion Principle</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article id="q50" class="qa-section">
+                    <h3 class="question">50. What are common design patterns in C#?</h3>
+                    <div class="answer">
+                        <strong>Answer:</strong>
+                        <p>Common design patterns include:</p>
+                        <ul>
+                            <li><strong>Singleton:</strong> Ensure a class has only one instance</li>
+                            <li><strong>Factory:</strong> Create objects without specifying exact class</li>
+                            <li><strong>Repository:</strong> Abstraction of data layer</li>
+                            <li><strong>Observer:</strong> Define one-to-many dependency between objects</li>
+                            <li><strong>Strategy:</strong> Define family of algorithms</li>
+                            <li><strong>Decorator:</strong> Add responsibilities to objects dynamically</li>
+                        </ul>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Summary -->
+            <section style="margin-top: 4rem; padding: 2rem; background: var(--surface-color); border-radius: 8px;">
+                <h2 class="text-center">Summary</h2>
+                <p class="text-center" style="color: var(--text-secondary);">
+                    These 50 questions cover .NET and C# from beginner to advanced level, including OOP concepts, 
+                    LINQ, async programming, Entity Framework, ASP.NET Core, and design patterns.
+                </p>
+                <div style="display: flex; justify-content: center; gap: 2rem; margin-top: 2rem; flex-wrap: wrap;">
+                    <div style="text-align: center;">
+                        <strong style="display: block; font-size: 2rem; color: #512bd4;">20</strong>
+                        <span style="color: var(--text-secondary);">Beginner</span>
+                    </div>
+                    <div style="text-align: center;">
+                        <strong style="display: block; font-size: 2rem; color: #512bd4;">20</strong>
+                        <span style="color: var(--text-secondary);">Intermediate</span>
+                    </div>
+                    <div style="text-align: center;">
+                        <strong style="display: block; font-size: 2rem; color: #512bd4;">10</strong>
+                        <span style="color: var(--text-secondary);">Advanced</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Toggle sidebar on mobile
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            sidebar.classList.toggle('open');
+        }
+
+        // Toggle navigation section
+        function toggleSection(element) {
+            element.classList.toggle('collapsed');
+            const navList = element.nextElementSibling;
+            navList.classList.toggle('collapsed');
+        }
+
+        // Copy code functionality
+        function copyCode(button) {
+            const codeBlock = button.closest('.code-block-wrapper').querySelector('code');
+            const text = codeBlock.textContent;
+            
+            navigator.clipboard.writeText(text).then(() => {
+                button.textContent = 'Copied!';
+                button.classList.add('copied');
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                    button.classList.remove('copied');
+                }, 2000);
+            });
+        }
+
+        // Highlight active nav link
+        function highlightActiveLink() {
+            const navLinks = document.querySelectorAll('.nav-list a');
+            const sections = document.querySelectorAll('.qa-section');
+            
+            let currentSection = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.pageYOffset >= (sectionTop - 100)) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${currentSection}`) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('.nav-list a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const targetId = link.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    
+                    // Close sidebar on mobile after clicking
+                    if (window.innerWidth <= 768) {
+                        document.getElementById('sidebar').classList.remove('open');
+                    }
+                }
+            });
+        });
+
+        // Listen to scroll for active link highlighting
+        window.addEventListener('scroll', highlightActiveLink);
+        
+        // Initial highlight
+        highlightActiveLink();
+
+        // Close sidebar when clicking outside on mobile
+        document.addEventListener('click', (e) => {
+            const sidebar = document.getElementById('sidebar');
+            const menuBtn = document.querySelector('.mobile-menu-btn');
+            
+            if (window.innerWidth <= 768 && 
+                sidebar.classList.contains('open') && 
+                !sidebar.contains(e.target) && 
+                e.target !== menuBtn) {
+                sidebar.classList.remove('open');
+            }
+        });
+    </script>
+</body>
+</html>
